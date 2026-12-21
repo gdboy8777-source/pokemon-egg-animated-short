@@ -105,7 +105,9 @@ BOARD.forEach((entry, n) => {
 			shot.figures.push({who: a.id, ...base});
 			for (const [build, part, off] of WORN[a.id] ?? []) shot.builds.push({build, name: `${a.id}_${build}`, on: `${a.id}.${part}`, at: off});
 		} else if (BUILDS.has(a.id)) {
-			const bm = moves.map((m) => (['talk', 'shift', 'laugh', 'wave', 'nod', 'cheer', 'shake_head', 'shrug', 'point'].includes(m.move) ? {...m, move: m.move === 'talk' || m.move === 'shift' ? 'stand' : m.move === 'wave' ? 'wave' : 'jump'} : m));
+			const OK = ['stand', 'walk', 'run', 'crawl', 'drive', 'fly', 'float', 'rise', 'sink', 'jump', 'turn', 'look', 'roar', 'wave'];
+			const MAP = {recoil: 'jump', cheer: 'jump', laugh: 'jump', hold_up: 'wave', cower: 'stand', crouch: 'stand', point: 'stand', nod: 'stand', shake_head: 'stand', shrug: 'stand', talk: 'stand', shift: 'stand', sit: 'stand', put_down: 'stand', pick_up: 'stand', shout: 'roar'};
+			const bm = moves.map((m) => ({...m, move: OK.includes(m.move) ? m.move : MAP[m.move] ?? 'stand'}));
 			const bf = faces.map(([t, f]) => [t, f]);
 			shot.builds.push({build: a.id, name: a.id, at: base.at, facing: base.facing, height: entry.size?.[a.id], moves: bm, faces: bf});
 		} else fail(`unknown actor ${a.id}`);
