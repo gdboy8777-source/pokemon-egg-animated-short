@@ -1,0 +1,137 @@
+{
+ "place": "street",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  },
+  {
+   "who": "nico",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "banner",
+   "at": [
+    0,
+    2.6,
+    -2
+   ],
+   "text": "EGG DAY"
+  },
+  {
+   "thing": "gift",
+   "at": [
+    -2.2,
+    0.8
+   ]
+  },
+  {
+   "thing": "balloon",
+   "at": [
+    2.2,
+    0.6
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "confetti",
+   "at": [
+    0,
+    3,
+    0.5
+   ]
+  }
+ ],
+ "crowds": [
+  {
+   "count": 12,
+   "area": [
+    -4,
+    -3.5,
+    4,
+    -1
+   ],
+   "facing": 0,
+   "move": "cheer",
+   "faces": [
+    [
+     0,
+     [
+      "happy",
+      "smile"
+     ]
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     3,
+     2.3,
+     9
+    ],
+    "look": [
+     0,
+     1.2,
+     0
+    ],
+    "fov": 42,
+    "focus": "mc"
+   },
+   {
+    "at": "end",
+    "from": [
+     2.52,
+     2.1239999999999997,
+     7.5600000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     0
+    ],
+    "fov": 42,
+    "focus": "mc"
+   }
+  ]
+ }
+}

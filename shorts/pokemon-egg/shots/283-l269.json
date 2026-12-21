@@ -1,0 +1,87 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "ditto_h",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "point",
+     "target": [
+      0.5,
+      1.5,
+      -2
+     ]
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "determined"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "tv",
+   "at": [
+    0.6,
+    1.5,
+    -3
+   ],
+   "text": "CONFIRM\nFAMILY: YES"
+  }
+ ],
+ "effects": [
+  {
+   "effect": "glow",
+   "at": [
+    0.6,
+    1.5,
+    -2.9
+   ],
+   "colour": "#6fff9a"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0,
+     1.8,
+     4
+    ],
+    "look": [
+     0.3,
+     1.5,
+     -2.5
+    ],
+    "fov": 38,
+    "focus": "ditto_h"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.3,
+     1.7,
+     3.2
+    ],
+    "look": [
+     0.5,
+     1.5,
+     -2.5
+    ],
+    "fov": 38,
+    "focus": "ditto_h"
+   }
+  ]
+ }
+}

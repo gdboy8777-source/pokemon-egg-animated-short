@@ -1,0 +1,40 @@
+{
+ "place": "schoolyard",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "axel",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shout"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "words",
+   "on": "axel",
+   "text": "BETRAYAL!"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "axel",
+  "framing": "chest_up",
+  "to": "face",
+  "side": -12
+ }
+}

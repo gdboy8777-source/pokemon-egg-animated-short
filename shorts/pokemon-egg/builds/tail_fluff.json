@@ -1,0 +1,38 @@
+{
+ "about": "fluffy cream-tipped tail",
+ "ground": false,
+ "parts": [
+  {
+   "name": "t",
+   "size": [
+    0.22,
+    0.22,
+    0.5
+   ],
+   "at": [
+    0,
+    0.1,
+    -0.2
+   ],
+   "colour": "#b57a3c",
+   "kind": "tail",
+   "look": "fur"
+  },
+  {
+   "name": "tip",
+   "size": [
+    0.24,
+    0.24,
+    0.16
+   ],
+   "at": [
+    0,
+    0.1,
+    -0.5
+   ],
+   "colour": "#f3e2bf",
+   "on": "t",
+   "look": "fur"
+  }
+ ]
+}

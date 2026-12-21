@@ -1,0 +1,99 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "look",
+     "target": [
+      0.5,
+      2.2,
+      -3
+     ]
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "surprised"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "tv",
+   "at": [
+    0.6,
+    1.8,
+    -3
+   ],
+   "text": "VEX\nLIVE"
+  }
+ ],
+ "builds": [
+  {
+   "build": "ditto",
+   "name": "ditto",
+   "at": [
+    1,
+    0.5
+   ],
+   "facing": -25,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "worried"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.8,
+     2,
+     4.4
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mc"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.672,
+     1.8719999999999999,
+     3.6160000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mc"
+   }
+  ]
+ }
+}

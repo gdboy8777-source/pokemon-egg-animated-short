@@ -1,0 +1,92 @@
+{
+ "place": "schoolyard",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "axel",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "charizard",
+   "name": "charizard",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "car",
+   "at": [
+    -3.2,
+    -1.5
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     3,
+     2.3,
+     9
+    ],
+    "look": [
+     0,
+     1.2,
+     0
+    ],
+    "fov": 42,
+    "focus": "axel"
+   },
+   {
+    "at": "end",
+    "from": [
+     2.52,
+     2.1239999999999997,
+     7.5600000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     0
+    ],
+    "fov": 42,
+    "focus": "axel"
+   }
+  ]
+ }
+}

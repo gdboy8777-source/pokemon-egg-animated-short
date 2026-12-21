@@ -1,0 +1,94 @@
+{
+ "place": "street",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "nico",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shrug"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "embarrassed"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "pikachu",
+   "name": "pikachu",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "wall_sign",
+   "at": [
+    0,
+    2.2,
+    -2.6
+   ],
+   "text": "NAME:\nPIKACHU"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     3,
+     2.3,
+     9
+    ],
+    "look": [
+     0,
+     1.2,
+     0
+    ],
+    "fov": 42,
+    "focus": "nico"
+   },
+   {
+    "at": "end",
+    "from": [
+     2.52,
+     2.1239999999999997,
+     7.5600000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     0
+    ],
+    "fov": 42,
+    "focus": "nico"
+   }
+  ]
+ }
+}

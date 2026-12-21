@@ -1,0 +1,93 @@
+{
+ "about": "yellow duck with a cream beak, hands on its head",
+ "parts": [
+  {
+   "name": "body",
+   "size": [
+    0.44,
+    0.5,
+    0.36
+   ],
+   "at": [
+    0,
+    0.4,
+    0
+   ],
+   "colour": "#f2cf3c",
+   "look": "fur"
+  },
+  {
+   "name": "head",
+   "size": [
+    0.5,
+    0.44,
+    0.44
+   ],
+   "at": [
+    0,
+    0.88,
+    0.06
+   ],
+   "colour": "#f2cf3c",
+   "on": "body",
+   "kind": "head",
+   "face": {
+    "draw": [
+     "eyes",
+     "brows"
+    ],
+    "eyes": "wide",
+    "raise": 0.1
+   }
+  },
+  {
+   "name": "beak",
+   "size": [
+    0.34,
+    0.14,
+    0.22
+   ],
+   "at": [
+    0,
+    0.78,
+    0.36
+   ],
+   "colour": "#f6e7c0",
+   "on": "head"
+  },
+  {
+   "name": "arm",
+   "size": [
+    0.1,
+    0.28,
+    0.1
+   ],
+   "at": [
+    0.28,
+    0.5,
+    0.06
+   ],
+   "colour": "#f2cf3c",
+   "pair": true,
+   "on": "body",
+   "kind": "arm"
+  },
+  {
+   "name": "leg",
+   "size": [
+    0.14,
+    0.14,
+    0.26
+   ],
+   "at": [
+    0.12,
+    0.07,
+    0.08
+   ],
+   "colour": "#f6e7c0",
+   "pair": true,
+   "on": "body",
+   "kind": "leg"
+  }
+ ]
+}

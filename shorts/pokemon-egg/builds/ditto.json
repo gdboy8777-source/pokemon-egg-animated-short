@@ -1,0 +1,62 @@
+{
+ "about": "pink gooey blob with a simple smiling face",
+ "parts": [
+  {
+   "name": "body",
+   "size": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "at": [
+    0,
+    0.28,
+    0
+   ],
+   "colour": "#e9a6e8",
+   "shape": "ball",
+   "kind": "body",
+   "face": {
+    "draw": [
+     "eyes",
+     "mouth"
+    ],
+    "eyes": "small",
+    "raise": -0.05
+   }
+  },
+  {
+   "name": "puddle",
+   "size": [
+    0.95,
+    0.08,
+    0.9
+   ],
+   "at": [
+    0,
+    0.04,
+    0
+   ],
+   "colour": "#e18ee0",
+   "shape": "cylinder",
+   "shadow": false
+  },
+  {
+   "name": "blob",
+   "size": [
+    0.22,
+    0.2,
+    0.22
+   ],
+   "at": [
+    0.3,
+    0.42,
+    0.1
+   ],
+   "colour": "#e9a6e8",
+   "shape": "ball",
+   "on": "body",
+   "kind": "loose"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "about": "big orange dragon, cream belly, blue-green wings, flame on tail",
+ "parts": [
+  {
+   "name": "body",
+   "size": [
+    0.78,
+    0.9,
+    0.58
+   ],
+   "at": [
+    0,
+    1.1,
+    0
+   ],
+   "colour": "#f08a24",
+   "look": "scales"
+  },
+  {
+   "name": "belly",
+   "size": [
+    0.52,
+    0.7,
+    0.06
+   ],
+   "at": [
+    0,
+    1.05,
+    0.3
+   ],
+   "colour": "#f6d98f",
+   "on": "body"
+  },
+  {
+   "name": "neck",
+   "size": [
+    0.3,
+    0.4,
+    0.3
+   ],
+   "at": [
+    0,
+    1.65,
+    0.1
+   ],
+   "colour": "#f08a24",
+   "on": "body",
+   "kind": "head"
+  },
+  {
+   "name": "head",
+   "size": [
+    0.52,
+    0.46,
+    0.56
+   ],
+   "at": [
+    0,
+    1.95,
+    0.18
+   ],
+   "colour": "#f08a24",
+   "on": "neck",
+   "kind": "head",
+   "look": "scales",
+   "face": {
+    "draw": [
+     "eyes",
+     "brows"
+    ],
+    "eyes": "round",
+    "raise": 0.1
+   }
+  },
+  {
+   "name": "snout",
+   "size": [
+    0.34,
+    0.2,
+    0.28
+   ],
+   "at": [
+    0,
+    1.88,
+    0.5
+   ],
+   "colour": "#f4973a",
+   "on": "head"
+  },
+  {
+   "name": "horn",
+   "size": [
+    0.08,
+    0.22,
+    0.08
+   ],
+   "at": [
+    0.16,
+    2.28,
+    -0.06
+   ],
+   "colour": "#f6efe0",
+   "pair": true,
+   "shape": "cone",
+   "on": "head",
+   "turn": [
+    -30,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "wing",
+   "size": [
+    0.07,
+    0.9,
+    0.9
+   ],
+   "at": [
+    0.55,
+    1.5,
+    -0.3
+   ],
+   "colour": "#2b8f9a",
+   "pair": true,
+   "on": "body",
+   "kind": "wing"
+  },
+  {
+   "name": "arm",
+   "size": [
+    0.16,
+    0.5,
+    0.16
+   ],
+   "at": [
+    0.5,
+    1.1,
+    0.2
+   ],
+   "colour": "#f08a24",
+   "pair": true,
+   "on": "body",
+   "kind": "arm"
+  },
+  {
+   "name": "leg",
+   "size": [
+    0.26,
+    0.6,
+    0.3
+   ],
+   "at": [
+    0.24,
+    0.3,
+    0.05
+   ],
+   "colour": "#e07a1c",
+   "pair": true,
+   "on": "body",
+   "kind": "leg"
+  },
+  {
+   "name": "tail",
+   "size": [
+    0.2,
+    0.2,
+    0.9
+   ],
+   "at": [
+    0,
+    0.55,
+    -0.7
+   ],
+   "colour": "#f08a24",
+   "on": "body",
+   "kind": "tail",
+   "look": "scales"
+  },
+  {
+   "name": "flame",
+   "size": [
+    0.26,
+    0.36,
+    0.26
+   ],
+   "at": [
+    0,
+    0.75,
+    -1.2
+   ],
+   "colour": "#ffb02e",
+   "on": "tail",
+   "shape": "cone",
+   "look": "glow"
+  }
+ ]
+}

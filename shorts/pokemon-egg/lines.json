@@ -1,0 +1,2981 @@
+[
+{
+"i": 0,
+"speaker": "Narrator",
+"text": "My Pokémon egg just walked out of my bedroom.",
+"w0": 0,
+"w1": 8,
+"start": 0.0,
+"end": 2.86
+},
+{
+"i": 1,
+"speaker": "Narrator",
+"text": "Wearing my hoodie.",
+"w0": 9,
+"w1": 11,
+"start": 2.86,
+"end": 4.06
+},
+{
+"i": 2,
+"speaker": "Narrator",
+"text": "I hadn't even seen it hatch. And somehow, it had already escaped, joined a secret Pokémon group, and was about to get adopted by someone else.",
+"w0": 12,
+"w1": 37,
+"start": 4.06,
+"end": 10.22
+},
+{
+"i": 3,
+"speaker": "Narrator",
+"text": "On my birthday.",
+"w0": 38,
+"w1": 40,
+"start": 10.22,
+"end": 11.92
+},
+{
+"i": 4,
+"speaker": "Narrator",
+"text": "Okay, let me explain.",
+"w0": 41,
+"w1": 44,
+"start": 11.92,
+"end": 13.28
+},
+{
+"i": 5,
+"speaker": "Narrator",
+"text": "In my town, everyone gets a Pokémon egg on their thirteenth birthday.",
+"w0": 45,
+"w1": 56,
+"start": 13.28,
+"end": 16.58
+},
+{
+"i": 6,
+"speaker": "Narrator",
+"text": "Some hatch into cute Pokémon. Some hatch into tiny monsters that eat your furniture. No in-between.",
+"w0": 57,
+"w1": 72,
+"start": 16.58,
+"end": 21.56
+},
+{
+"i": 7,
+"speaker": "Narrator",
+"text": "But here's the weird part.",
+"w0": 73,
+"w1": 77,
+"start": 21.56,
+"end": 23.16
+},
+{
+"i": 8,
+"speaker": "Narrator",
+"text": "Every night at exactly nine, Pokémon transform into human forms. They still keep their Pokémon abilities and some of their original features. At sunrise, they turn back.",
+"w0": 78,
+"w1": 104,
+"start": 23.16,
+"end": 32.0
+},
+{
+"i": 9,
+"speaker": "Narrator",
+"text": "And once a year, there's something called Family Choice Night.",
+"w0": 105,
+"w1": 114,
+"start": 32.0,
+"end": 34.66
+},
+{
+"i": 10,
+"speaker": "Narrator",
+"text": "That's when Pokémon can decide whether they want to stay with their current trainer or find a new family.",
+"w0": 115,
+"w1": 133,
+"start": 34.66,
+"end": 38.96
+},
+{
+"i": 11,
+"speaker": "Narrator",
+"text": "The Pokémon makes the choice. The new family has to accept. And the old trainer can't stop a transfer just because they don't like it.",
+"w0": 134,
+"w1": 158,
+"start": 38.96,
+"end": 44.94
+},
+{
+"i": 12,
+"speaker": "Narrator",
+"text": "All decisions must be registered before midnight.",
+"w0": 159,
+"w1": 165,
+"start": 44.94,
+"end": 47.78
+},
+{
+"i": 13,
+"speaker": "Narrator",
+"text": "Guess when my birthday was.",
+"w0": 166,
+"w1": 170,
+"start": 47.78,
+"end": 49.2
+},
+{
+"i": 14,
+"speaker": "Narrator",
+"text": "Family Choice Night.",
+"w0": 171,
+"w1": 173,
+"start": 49.2,
+"end": 50.58
+},
+{
+"i": 15,
+"speaker": "Narrator",
+"text": "Iconic. Terrible. Both.",
+"w0": 174,
+"w1": 176,
+"start": 50.58,
+"end": 52.76
+},
+{
+"i": 16,
+"speaker": "Narrator",
+"text": "My best friend Nico got a Pikachu.",
+"w0": 177,
+"w1": 183,
+"start": 52.76,
+"end": 53.88
+},
+{
+"i": 17,
+"speaker": "Narrator",
+"text": "Its name is technically just Pikachu because Nico cannot name things.",
+"w0": 184,
+"w1": 194,
+"start": 53.88,
+"end": 58.18
+},
+{
+"i": 18,
+"speaker": "Narrator",
+"text": "Anyway, that Pikachu hides Nico's shoes in the fridge.",
+"w0": 195,
+"w1": 203,
+"start": 58.18,
+"end": 60.98
+},
+{
+"i": 19,
+"speaker": "Narrator",
+"text": "Why?",
+"w0": 204,
+"w1": 204,
+"start": 60.98,
+"end": 61.36
+},
+{
+"i": 20,
+"speaker": "Narrator",
+"text": "Because Nico once put dirty socks in the shoe cabinet.",
+"w0": 205,
+"w1": 214,
+"start": 61.36,
+"end": 64.04
+},
+{
+"i": 21,
+"speaker": "Narrator",
+"text": "Pikachu took it personally.",
+"w0": 215,
+"w1": 218,
+"start": 64.04,
+"end": 65.16
+},
+{
+"i": 22,
+"speaker": "Narrator",
+"text": "Aria's Eevee, Mochi, thinks she's Aria's relationship manager.",
+"w0": 219,
+"w1": 226,
+"start": 65.16,
+"end": 68.62
+},
+{
+"i": 23,
+"speaker": "Narrator",
+"text": "Aria tried to date a guy named Lucas. Mochi saw his haircut and walked out.",
+"w0": 227,
+"w1": 241,
+"start": 68.62,
+"end": 72.56
+},
+{
+"i": 24,
+"speaker": "Narrator",
+"text": "Date over. No appeal.",
+"w0": 242,
+"w1": 245,
+"start": 72.56,
+"end": 73.98
+},
+{
+"i": 25,
+"speaker": "Narrator",
+"text": "And Axel, the richest kid in school, has a Charizard.",
+"w0": 246,
+"w1": 255,
+"start": 73.98,
+"end": 76.84
+},
+{
+"i": 26,
+"speaker": "Narrator",
+"text": "He tried to ride him to school once.",
+"w0": 256,
+"w1": 263,
+"start": 76.84,
+"end": 78.7
+},
+{
+"i": 27,
+"speaker": "Narrator",
+"text": "Charizard refused.",
+"w0": 264,
+"w1": 265,
+"start": 78.7,
+"end": 79.86
+},
+{
+"i": 28,
+"speaker": "Narrator",
+"text": "Axel called it betrayal.",
+"w0": 266,
+"w1": 269,
+"start": 79.86,
+"end": 81.18
+},
+{
+"i": 29,
+"speaker": "Narrator",
+"text": "Charizard called it having legs.",
+"w0": 270,
+"w1": 274,
+"start": 81.18,
+"end": 83.28
+},
+{
+"i": 30,
+"speaker": "Narrator",
+"text": "So everyone's Pokémon had drama.",
+"w0": 275,
+"w1": 279,
+"start": 83.28,
+"end": 85.64
+},
+{
+"i": 31,
+"speaker": "Narrator",
+"text": "Mine just wouldn't hatch.",
+"w0": 280,
+"w1": 283,
+"start": 85.64,
+"end": 87.34
+},
+{
+"i": 32,
+"speaker": "Narrator",
+"text": "My egg was acting weird.",
+"w0": 284,
+"w1": 288,
+"start": 87.34,
+"end": 88.66
+},
+{
+"i": 33,
+"speaker": "Narrator",
+"text": "It moved when nobody was looking. It made tiny scratching sounds. Once, I caught it rolling away from my bed.",
+"w0": 289,
+"w1": 308,
+"start": 88.66,
+"end": 94.24
+},
+{
+"i": 34,
+"speaker": "Narrator",
+"text": "I took it to the Pokémon clinic.",
+"w0": 309,
+"w1": 315,
+"start": 94.24,
+"end": 95.66
+},
+{
+"i": 35,
+"speaker": "Narrator",
+"text": "The nurse scanned it.",
+"w0": 316,
+"w1": 319,
+"start": 95.66,
+"end": 96.8
+},
+{
+"i": 36,
+"speaker": "Narrator",
+"text": "Then scanned it again.",
+"w0": 320,
+"w1": 323,
+"start": 96.8,
+"end": 98.48
+},
+{
+"i": 37,
+"speaker": "Narrator",
+"text": "Then she just stared at the screen.",
+"w0": 324,
+"w1": 330,
+"start": 98.48,
+"end": 100.72
+},
+{
+"i": 38,
+"speaker": "Nurse",
+"text": "That's unusual.",
+"w0": 331,
+"w1": 332,
+"start": 100.72,
+"end": 102.64
+},
+{
+"i": 39,
+"speaker": "Main Character",
+"text": "Is it dying?",
+"w0": 333,
+"w1": 335,
+"start": 102.64,
+"end": 104.0
+},
+{
+"i": 40,
+"speaker": "Nurse",
+"text": "No.",
+"w0": 336,
+"w1": 336,
+"start": 104.0,
+"end": 105.0
+},
+{
+"i": 41,
+"speaker": "Main Character",
+"text": "Is it broken?",
+"w0": 337,
+"w1": 339,
+"start": 105.0,
+"end": 106.02
+},
+{
+"i": 42,
+"speaker": "Nurse",
+"text": "No.",
+"w0": 340,
+"w1": 340,
+"start": 106.02,
+"end": 107.02
+},
+{
+"i": 43,
+"speaker": "Main Character",
+"text": "Then why are you looking at it like that?",
+"w0": 341,
+"w1": 349,
+"start": 107.02,
+"end": 108.28
+},
+{
+"i": 44,
+"speaker": "Narrator",
+"text": "Its heartbeat was almost impossible to detect.",
+"w0": 350,
+"w1": 356,
+"start": 108.28,
+"end": 111.28
+},
+{
+"i": 45,
+"speaker": "Narrator",
+"text": "The nurse couldn't identify what was inside. She told me to take it home and wait.",
+"w0": 357,
+"w1": 372,
+"start": 111.28,
+"end": 115.38
+},
+{
+"i": 46,
+"speaker": "Narrator",
+"text": "So I did.",
+"w0": 373,
+"w1": 375,
+"start": 115.38,
+"end": 116.26
+},
+{
+"i": 47,
+"speaker": "Narrator",
+"text": "And at exactly nine at night, I heard a tiny click.",
+"w0": 376,
+"w1": 386,
+"start": 116.26,
+"end": 120.0
+},
+{
+"i": 48,
+"speaker": "Narrator",
+"text": "The egg was gone.",
+"w0": 387,
+"w1": 390,
+"start": 120.0,
+"end": 121.34
+},
+{
+"i": 49,
+"speaker": "Narrator",
+"text": "My hoodie was missing too.",
+"w0": 391,
+"w1": 395,
+"start": 121.34,
+"end": 123.0
+},
+{
+"i": 50,
+"speaker": "Narrator",
+"text": "There were tiny footprints across my carpet, leading straight to the door.",
+"w0": 396,
+"w1": 407,
+"start": 123.0,
+"end": 126.26
+},
+{
+"i": 51,
+"speaker": "Narrator",
+"text": "I grabbed my phone and followed them.",
+"w0": 408,
+"w1": 414,
+"start": 126.26,
+"end": 127.96
+},
+{
+"i": 52,
+"speaker": "Narrator",
+"text": "The footprints led outside.",
+"w0": 415,
+"w1": 418,
+"start": 127.96,
+"end": 129.62
+},
+{
+"i": 53,
+"speaker": "Narrator",
+"text": "Then I spotted Nico's Pikachu.",
+"w0": 419,
+"w1": 423,
+"start": 129.62,
+"end": 131.92
+},
+{
+"i": 54,
+"speaker": "Narrator",
+"text": "Except he wasn't a Pikachu anymore.",
+"w0": 424,
+"w1": 429,
+"start": 131.92,
+"end": 133.92
+},
+{
+"i": 55,
+"speaker": "Narrator",
+"text": "He was a teenager now, wearing Nico's jacket, with yellow ears and a lightning-shaped tail.",
+"w0": 430,
+"w1": 444,
+"start": 133.92,
+"end": 137.96
+},
+{
+"i": 56,
+"speaker": "Pikachu",
+"text": "You're following me?",
+"w0": 445,
+"w1": 447,
+"start": 137.96,
+"end": 139.64
+},
+{
+"i": 57,
+"speaker": "Main Character",
+"text": "You can talk?",
+"w0": 448,
+"w1": 450,
+"start": 139.64,
+"end": 141.18
+},
+{
+"i": 58,
+"speaker": "Pikachu",
+"text": "Obviously.",
+"w0": 451,
+"w1": 451,
+"start": 141.18,
+"end": 142.4
+},
+{
+"i": 59,
+"speaker": "Main Character",
+"text": "You have legs?",
+"w0": 452,
+"w1": 454,
+"start": 142.4,
+"end": 143.52
+},
+{
+"i": 60,
+"speaker": "Pikachu",
+"text": "Yeah. Weird, right?",
+"w0": 455,
+"w1": 457,
+"start": 143.52,
+"end": 145.3
+},
+{
+"i": 61,
+"speaker": "Main Character",
+"text": "Where are you going?",
+"w0": 458,
+"w1": 461,
+"start": 145.3,
+"end": 146.48
+},
+{
+"i": 62,
+"speaker": "Pikachu",
+"text": "Family Choice Night. I'm leaving Nico.",
+"w0": 462,
+"w1": 467,
+"start": 146.48,
+"end": 148.96
+},
+{
+"i": 63,
+"speaker": "Main Character",
+"text": "Why?",
+"w0": 468,
+"w1": 468,
+"start": 148.96,
+"end": 149.88
+},
+{
+"i": 64,
+"speaker": "Pikachu",
+"text": "I'm tired of living with someone who thinks dirty socks belong in a shoe cabinet.",
+"w0": 469,
+"w1": 483,
+"start": 149.88,
+"end": 153.1
+},
+{
+"i": 65,
+"speaker": "Main Character",
+"text": "Fair enough.",
+"w0": 484,
+"w1": 485,
+"start": 153.1,
+"end": 153.98
+},
+{
+"i": 66,
+"speaker": "Pikachu",
+"text": "Long story. I've got somewhere to be.",
+"w0": 486,
+"w1": 492,
+"start": 153.98,
+"end": 155.8
+},
+{
+"i": 67,
+"speaker": "Narrator",
+"text": "And then he just ran.",
+"w0": 493,
+"w1": 497,
+"start": 155.8,
+"end": 157.68
+},
+{
+"i": 68,
+"speaker": "Narrator",
+"text": "Gone.",
+"w0": 498,
+"w1": 498,
+"start": 157.68,
+"end": 158.38
+},
+{
+"i": 69,
+"speaker": "Narrator",
+"text": "Cool.",
+"w0": 499,
+"w1": 499,
+"start": 158.38,
+"end": 159.44
+},
+{
+"i": 70,
+"speaker": "Narrator",
+"text": "My birthday was officially a crime scene.",
+"w0": 500,
+"w1": 506,
+"start": 159.44,
+"end": 161.46
+},
+{
+"i": 71,
+"speaker": "Narrator",
+"text": "I followed him to the old mall that's been closed for years.",
+"w0": 507,
+"w1": 518,
+"start": 161.46,
+"end": 164.04
+},
+{
+"i": 72,
+"speaker": "Narrator",
+"text": "But tonight, it was packed.",
+"w0": 519,
+"w1": 523,
+"start": 164.04,
+"end": 165.4
+},
+{
+"i": 73,
+"speaker": "Narrator",
+"text": "A giant neon sign flashed, Pokémon Home Market. Find a New Family. Please Don't Eat the Furniture.",
+"w0": 524,
+"w1": 540,
+"start": 165.4,
+"end": 171.92
+},
+{
+"i": 74,
+"speaker": "Narrator",
+"text": "Apparently, this was an underground meetup where Pokémon could find new families before the midnight registration deadline.",
+"w0": 541,
+"w1": 557,
+"start": 171.92,
+"end": 176.76
+},
+{
+"i": 75,
+"speaker": "Narrator",
+"text": "A giant Snorlax named Snooze was sleeping while standing up at the entrance.",
+"w0": 558,
+"w1": 570,
+"start": 176.76,
+"end": 180.62
+},
+{
+"i": 76,
+"speaker": "Narrator",
+"text": "A Gengar named Gizmo was taking selfies with a security badge.",
+"w0": 571,
+"w1": 581,
+"start": 180.62,
+"end": 183.82
+},
+{
+"i": 77,
+"speaker": "Narrator",
+"text": "Nobody cared.",
+"w0": 582,
+"w1": 583,
+"start": 183.82,
+"end": 185.16
+},
+{
+"i": 78,
+"speaker": "Narrator",
+"text": "Inside, Pokémon were scrolling through family profiles on giant screens.",
+"w0": 584,
+"w1": 593,
+"start": 185.16,
+"end": 188.96
+},
+{
+"i": 79,
+"speaker": "Narrator",
+"text": "One Magikarp was crying because nobody had picked him.",
+"w0": 594,
+"w1": 602,
+"start": 188.96,
+"end": 191.74
+},
+{
+"i": 80,
+"speaker": "Narrator",
+"text": "Someone please adopt that fish.",
+"w0": 603,
+"w1": 607,
+"start": 191.74,
+"end": 193.54
+},
+{
+"i": 81,
+"speaker": "Narrator",
+"text": "I spotted Pikachu disappearing into the crowd.",
+"w0": 608,
+"w1": 614,
+"start": 193.54,
+"end": 196.58
+},
+{
+"i": 82,
+"speaker": "Narrator",
+"text": "Then someone tapped my shoulder.",
+"w0": 615,
+"w1": 619,
+"start": 196.58,
+"end": 198.26
+},
+{
+"i": 83,
+"speaker": "Narrator",
+"text": "A teenager in a purple hoodie. Pink hair. Purple marks on his face.",
+"w0": 620,
+"w1": 632,
+"start": 198.26,
+"end": 202.2
+},
+{
+"i": 84,
+"speaker": "Ditto",
+"text": "Looking for someone?",
+"w0": 633,
+"w1": 635,
+"start": 202.2,
+"end": 203.4
+},
+{
+"i": 85,
+"speaker": "Main Character",
+"text": "My Pokémon egg.",
+"w0": 636,
+"w1": 638,
+"start": 203.4,
+"end": 204.76
+},
+{
+"i": 86,
+"speaker": "Ditto",
+"text": "Got a picture?",
+"w0": 639,
+"w1": 641,
+"start": 204.76,
+"end": 205.68
+},
+{
+"i": 87,
+"speaker": "Narrator",
+"text": "I showed him.",
+"w0": 642,
+"w1": 644,
+"start": 205.68,
+"end": 206.74
+},
+{
+"i": 88,
+"speaker": "Narrator",
+"text": "He went completely silent.",
+"w0": 645,
+"w1": 648,
+"start": 206.74,
+"end": 208.62
+},
+{
+"i": 89,
+"speaker": "Narrator",
+"text": "Then he pointed at himself.",
+"w0": 649,
+"w1": 653,
+"start": 208.62,
+"end": 210.2
+},
+{
+"i": 90,
+"speaker": "Ditto",
+"text": "That's me.",
+"w0": 654,
+"w1": 655,
+"start": 210.2,
+"end": 211.2
+},
+{
+"i": 91,
+"speaker": "Narrator",
+"text": "His face started stretching like melted jelly.",
+"w0": 656,
+"w1": 662,
+"start": 211.2,
+"end": 213.78
+},
+{
+"i": 92,
+"speaker": "Narrator",
+"text": "His arms changed shape.",
+"w0": 663,
+"w1": 666,
+"start": 213.78,
+"end": 215.38
+},
+{
+"i": 93,
+"speaker": "Narrator",
+"text": "And suddenly, a Ditto was standing in front of me.",
+"w0": 667,
+"w1": 676,
+"start": 215.38,
+"end": 218.1
+},
+{
+"i": 94,
+"speaker": "Main Character",
+"text": "You were my egg?",
+"w0": 677,
+"w1": 680,
+"start": 218.1,
+"end": 219.7
+},
+{
+"i": 95,
+"speaker": "Ditto",
+"text": "Technically, yes.",
+"w0": 681,
+"w1": 682,
+"start": 219.7,
+"end": 221.0
+},
+{
+"i": 96,
+"speaker": "Main Character",
+"text": "Why were you hiding in my room?",
+"w0": 683,
+"w1": 689,
+"start": 221.0,
+"end": 222.04
+},
+{
+"i": 97,
+"speaker": "Ditto",
+"text": "Because I was hiding from him.",
+"w0": 690,
+"w1": 695,
+"start": 222.04,
+"end": 224.0
+},
+{
+"i": 98,
+"speaker": "Narrator",
+"text": "I slowly looked at the giant screen behind him.",
+"w0": 696,
+"w1": 704,
+"start": 224.0,
+"end": 226.54
+},
+{
+"i": 99,
+"speaker": "Narrator",
+"text": "On the screen was Vex.",
+"w0": 705,
+"w1": 709,
+"start": 226.54,
+"end": 227.82
+},
+{
+"i": 100,
+"speaker": "Narrator",
+"text": "The biggest Pokémon battle streamer online.",
+"w0": 710,
+"w1": 715,
+"start": 227.82,
+"end": 230.56
+},
+{
+"i": 101,
+"speaker": "Narrator",
+"text": "Millions of followers. Expensive battles. Ridiculous challenges.",
+"w0": 716,
+"w1": 722,
+"start": 230.56,
+"end": 233.64
+},
+{
+"i": 102,
+"speaker": "Narrator",
+"text": "And apparently, he was looking for someone.",
+"w0": 723,
+"w1": 729,
+"start": 233.64,
+"end": 235.34
+},
+{
+"i": 103,
+"speaker": "Vex",
+"text": "If anyone finds my Ditto, contact me immediately. He stole my championship badge and copied my entire team.",
+"w0": 730,
+"w1": 747,
+"start": 235.34,
+"end": 240.76
+},
+{
+"i": 104,
+"speaker": "Narrator",
+"text": "I slowly turned toward Ditto.",
+"w0": 748,
+"w1": 752,
+"start": 240.76,
+"end": 242.62
+},
+{
+"i": 105,
+"speaker": "Main Character",
+"text": "Wait. You stole his badge?",
+"w0": 753,
+"w1": 757,
+"start": 242.62,
+"end": 246.28
+},
+{
+"i": 106,
+"speaker": "Ditto",
+"text": "I borrowed it.",
+"w0": 758,
+"w1": 760,
+"start": 246.28,
+"end": 247.36
+},
+{
+"i": 107,
+"speaker": "Main Character",
+"text": "You stole it?",
+"w0": 761,
+"w1": 763,
+"start": 247.36,
+"end": 248.56
+},
+{
+"i": 108,
+"speaker": "Ditto",
+"text": "Okay, technically, I took it when I escaped.",
+"w0": 764,
+"w1": 771,
+"start": 248.56,
+"end": 250.62
+},
+{
+"i": 109,
+"speaker": "Main Character",
+"text": "Why?",
+"w0": 772,
+"w1": 772,
+"start": 250.62,
+"end": 252.12
+},
+{
+"i": 110,
+"speaker": "Ditto",
+"text": "He kept forcing me into battles. Once, he made me fight three Pokémon at the same time!",
+"w0": 773,
+"w1": 789,
+"start": 252.12,
+"end": 256.6
+},
+{
+"i": 111,
+"speaker": "Main Character",
+"text": "You're a Ditto.",
+"w0": 790,
+"w1": 792,
+"start": 256.6,
+"end": 257.54
+},
+{
+"i": 112,
+"speaker": "Ditto",
+"text": "Exactly! I copied all three. Then I had to fight myself.",
+"w0": 793,
+"w1": 803,
+"start": 257.54,
+"end": 261.42
+},
+{
+"i": 113,
+"speaker": "Narrator",
+"text": "He went quiet.",
+"w0": 804,
+"w1": 806,
+"start": 261.42,
+"end": 262.5
+},
+{
+"i": 114,
+"speaker": "Narrator",
+"text": "Then he said something that made me stop joking.",
+"w0": 807,
+"w1": 815,
+"start": 262.5,
+"end": 264.6
+},
+{
+"i": 115,
+"speaker": "Ditto",
+"text": "He didn't want a Pokémon. He wanted a winning machine.",
+"w0": 816,
+"w1": 825,
+"start": 264.6,
+"end": 267.74
+},
+{
+"i": 116,
+"speaker": "Narrator",
+"text": "Apparently, Vex was Ditto's registered trainer.",
+"w0": 826,
+"w1": 831,
+"start": 267.74,
+"end": 269.76
+},
+{
+"i": 117,
+"speaker": "Narrator",
+"text": "He treated Ditto like a weapon.",
+"w0": 832,
+"w1": 837,
+"start": 269.76,
+"end": 271.12
+},
+{
+"i": 118,
+"speaker": "Narrator",
+"text": "He kept making him copy powerful Pokémon for battles, without caring what Ditto wanted.",
+"w0": 838,
+"w1": 851,
+"start": 271.12,
+"end": 274.94
+},
+{
+"i": 119,
+"speaker": "Narrator",
+"text": "Eventually, Ditto escaped and took Vex's championship badge with him.",
+"w0": 852,
+"w1": 861,
+"start": 274.94,
+"end": 277.8
+},
+{
+"i": 120,
+"speaker": "Narrator",
+"text": "But Vex wasn't going to let him go.",
+"w0": 862,
+"w1": 869,
+"start": 277.8,
+"end": 279.92
+},
+{
+"i": 121,
+"speaker": "Narrator",
+"text": "So Ditto came up with a plan.",
+"w0": 870,
+"w1": 876,
+"start": 279.92,
+"end": 281.38
+},
+{
+"i": 122,
+"speaker": "Narrator",
+"text": "He copied the shape of an unhatched Pokémon egg, hid himself inside a birthday egg delivery crate, and slipped into the town's egg distribution system.",
+"w0": 877,
+"w1": 901,
+"start": 281.38,
+"end": 288.12
+},
+{
+"i": 123,
+"speaker": "Narrator",
+"text": "The delivery system only registered the egg's appearance. It couldn't confirm Ditto's identity while he was disguised as an unhatched egg.",
+"w0": 902,
+"w1": 922,
+"start": 288.12,
+"end": 294.1
+},
+{
+"i": 124,
+"speaker": "Narrator",
+"text": "And since my birthday was on Family Choice Night, he planned to stay hidden until he could officially choose a new family.",
+"w0": 923,
+"w1": 944,
+"start": 294.1,
+"end": 299.56
+},
+{
+"i": 125,
+"speaker": "Narrator",
+"text": "The town's scanner couldn't identify him either because it was designed to identify actual Pokémon eggs, not a Ditto pretending to be one.",
+"w0": 945,
+"w1": 967,
+"start": 299.56,
+"end": 305.4
+},
+{
+"i": 126,
+"speaker": "Narrator",
+"text": "There was just one problem.",
+"w0": 968,
+"w1": 972,
+"start": 305.4,
+"end": 307.5
+},
+{
+"i": 127,
+"speaker": "Narrator",
+"text": "A tracking band on his wrist.",
+"w0": 973,
+"w1": 978,
+"start": 307.5,
+"end": 308.993
+},
+{
+"i": 128,
+"speaker": "Narrator",
+"text": "Vex had registered it to track him, and it couldn't be removed until Ditto's new family was officially approved.",
+"w0": 979,
+"w1": 997,
+"start": 308.993,
+"end": 314.34
+},
+{
+"i": 129,
+"speaker": "Narrator",
+"text": "Suddenly, the band started flashing red.",
+"w0": 998,
+"w1": 1003,
+"start": 314.34,
+"end": 317.66
+},
+{
+"i": 130,
+"speaker": "Ditto",
+"text": "Oh no.",
+"w0": 1004,
+"w1": 1005,
+"start": 317.66,
+"end": 318.56
+},
+{
+"i": 131,
+"speaker": "Main Character",
+"text": "What?",
+"w0": 1006,
+"w1": 1006,
+"start": 318.56,
+"end": 319.34
+},
+{
+"i": 132,
+"speaker": "Ditto",
+"text": "Vex's tracker has locked onto this building.",
+"w0": 1007,
+"w1": 1013,
+"start": 319.34,
+"end": 321.24
+},
+{
+"i": 133,
+"speaker": "Ditto",
+"text": "He's close.",
+"w0": 1014,
+"w1": 1015,
+"start": 321.24,
+"end": 322.36
+},
+{
+"i": 134,
+"speaker": "Ditto",
+"text": "We need to go!",
+"w0": 1016,
+"w1": 1019,
+"start": 322.36,
+"end": 323.54
+},
+{
+"i": 135,
+"speaker": "Narrator",
+"text": "We ran.",
+"w0": 1020,
+"w1": 1021,
+"start": 323.54,
+"end": 324.64
+},
+{
+"i": 136,
+"speaker": "Narrator",
+"text": "The whole mall exploded into chaos.",
+"w0": 1022,
+"w1": 1027,
+"start": 324.64,
+"end": 326.23
+},
+{
+"i": 137,
+"speaker": "Narrator",
+"text": "A Jigglypuff jumped into a shopping cart.",
+"w0": 1028,
+"w1": 1034,
+"start": 326.23,
+"end": 328.28
+},
+{
+"i": 138,
+"speaker": "Narrator",
+"text": "A Psyduck ran straight into a wall.",
+"w0": 1035,
+"w1": 1041,
+"start": 328.28,
+"end": 330.3
+},
+{
+"i": 139,
+"speaker": "Narrator",
+"text": "Someone dropped an entire box of Poké Balls.",
+"w0": 1042,
+"w1": 1049,
+"start": 330.3,
+"end": 332.43
+},
+{
+"i": 140,
+"speaker": "Narrator",
+"text": "Snooze stayed asleep, obviously.",
+"w0": 1050,
+"w1": 1053,
+"start": 332.43,
+"end": 334.36
+},
+{
+"i": 141,
+"speaker": "Narrator",
+"text": "And Ditto?",
+"w0": 1054,
+"w1": 1055,
+"start": 334.36,
+"end": 334.8
+},
+{
+"i": 142,
+"speaker": "Narrator",
+"text": "He turned into a giant vending machine.",
+"w0": 1056,
+"w1": 1062,
+"start": 334.8,
+"end": 337.96
+},
+{
+"i": 143,
+"speaker": "Main Character",
+"text": "Seriously?",
+"w0": 1063,
+"w1": 1063,
+"start": 337.96,
+"end": 339.0
+},
+{
+"i": 144,
+"speaker": "Ditto",
+"text": "Get in!",
+"w0": 1064,
+"w1": 1065,
+"start": 339.0,
+"end": 339.76
+},
+{
+"i": 145,
+"speaker": "Narrator",
+"text": "A panel on the front opened like a door.",
+"w0": 1066,
+"w1": 1074,
+"start": 339.76,
+"end": 341.7
+},
+{
+"i": 146,
+"speaker": "Narrator",
+"text": "I climbed inside.",
+"w0": 1075,
+"w1": 1077,
+"start": 341.7,
+"end": 343.0
+},
+{
+"i": 147,
+"speaker": "Narrator",
+"text": "Honestly? Very comfy.",
+"w0": 1078,
+"w1": 1080,
+"start": 343.0,
+"end": 345.12
+},
+{
+"i": 148,
+"speaker": "Narrator",
+"text": "Vex walked up.",
+"w0": 1081,
+"w1": 1083,
+"start": 345.12,
+"end": 346.04
+},
+{
+"i": 149,
+"speaker": "Narrator",
+"text": "Stared at the machine.",
+"w0": 1084,
+"w1": 1087,
+"start": 346.04,
+"end": 347.34
+},
+{
+"i": 150,
+"speaker": "Narrator",
+"text": "Checked his tracker.",
+"w0": 1088,
+"w1": 1090,
+"start": 347.34,
+"end": 348.5
+},
+{
+"i": 151,
+"speaker": "Narrator",
+"text": "Then slowly turned around.",
+"w0": 1091,
+"w1": 1094,
+"start": 348.5,
+"end": 350.52
+},
+{
+"i": 152,
+"speaker": "Vex",
+"text": "Interesting.",
+"w0": 1095,
+"w1": 1095,
+"start": 350.52,
+"end": 351.46
+},
+{
+"i": 153,
+"speaker": "Narrator",
+"text": "The vending machine started sweating.",
+"w0": 1096,
+"w1": 1100,
+"start": 351.46,
+"end": 353.24
+},
+{
+"i": 154,
+"speaker": "Main Character",
+"text": "Can vending machines sweat?",
+"w0": 1101,
+"w1": 1104,
+"start": 353.24,
+"end": 354.82
+},
+{
+"i": 155,
+"speaker": "Ditto",
+"text": "Not normally.",
+"w0": 1105,
+"w1": 1106,
+"start": 354.82,
+"end": 356.04
+},
+{
+"i": 156,
+"speaker": "Narrator",
+"text": "Vex reached out.",
+"w0": 1107,
+"w1": 1109,
+"start": 356.04,
+"end": 357.34
+},
+{
+"i": 157,
+"speaker": "Narrator",
+"text": "And just as he was about to touch it, a huge winged shadow dropped behind him.",
+"w0": 1110,
+"w1": 1125,
+"start": 357.34,
+"end": 361.16
+},
+{
+"i": 158,
+"speaker": "Narrator",
+"text": "It was Axel's Charizard.",
+"w0": 1126,
+"w1": 1129,
+"start": 361.16,
+"end": 362.18
+},
+{
+"i": 159,
+"speaker": "Narrator",
+"text": "His human form still had enormous wings, and right now, those wings were spread wide.",
+"w0": 1130,
+"w1": 1144,
+"start": 362.18,
+"end": 366.94
+},
+{
+"i": 160,
+"speaker": "Charizard",
+"text": "Need a lift?",
+"w0": 1145,
+"w1": 1147,
+"start": 366.94,
+"end": 367.82
+},
+{
+"i": 161,
+"speaker": "Narrator",
+"text": "I didn't ask questions.",
+"w0": 1148,
+"w1": 1151,
+"start": 367.82,
+"end": 370.04
+},
+{
+"i": 162,
+"speaker": "Narrator",
+"text": "We jumped onto Charizard's back, and he flew us straight out of there.",
+"w0": 1152,
+"w1": 1164,
+"start": 370.04,
+"end": 373.5
+},
+{
+"i": 163,
+"speaker": "Narrator",
+"text": "Vex was left yelling at the sky.",
+"w0": 1165,
+"w1": 1171,
+"start": 373.5,
+"end": 375.18
+},
+{
+"i": 164,
+"speaker": "Narrator",
+"text": "But the tracking band was still blinking.",
+"w0": 1172,
+"w1": 1178,
+"start": 375.18,
+"end": 377.3
+},
+{
+"i": 165,
+"speaker": "Narrator",
+"text": "He could still find us.",
+"w0": 1179,
+"w1": 1183,
+"start": 377.3,
+"end": 378.8
+},
+{
+"i": 166,
+"speaker": "Narrator",
+"text": "Charizard took an old route across the rooftops toward the train station.",
+"w0": 1184,
+"w1": 1195,
+"start": 378.8,
+"end": 381.74
+},
+{
+"i": 167,
+"speaker": "Narrator",
+"text": "We'd only bought ourselves a little time.",
+"w0": 1196,
+"w1": 1202,
+"start": 381.74,
+"end": 384.08
+},
+{
+"i": 168,
+"speaker": "Narrator",
+"text": "Charizard landed at the old train station.",
+"w0": 1203,
+"w1": 1209,
+"start": 384.08,
+"end": 385.88
+},
+{
+"i": 169,
+"speaker": "Narrator",
+"text": "And guess who was already waiting?",
+"w0": 1210,
+"w1": 1215,
+"start": 385.88,
+"end": 387.26
+},
+{
+"i": 170,
+"speaker": "Narrator",
+"text": "Nico's Pikachu.",
+"w0": 1216,
+"w1": 1217,
+"start": 387.26,
+"end": 389.06
+},
+{
+"i": 171,
+"speaker": "Narrator",
+"text": "Totally calm.",
+"w0": 1218,
+"w1": 1219,
+"start": 389.06,
+"end": 390.3
+},
+{
+"i": 172,
+"speaker": "Pikachu",
+"text": "You're late.",
+"w0": 1220,
+"w1": 1221,
+"start": 390.3,
+"end": 391.26
+},
+{
+"i": 173,
+"speaker": "Main Character",
+"text": "You knew about this?",
+"w0": 1222,
+"w1": 1225,
+"start": 391.26,
+"end": 393.2
+},
+{
+"i": 174,
+"speaker": "Pikachu",
+"text": "Obviously.",
+"w0": 1226,
+"w1": 1226,
+"start": 393.2,
+"end": 394.44
+},
+{
+"i": 175,
+"speaker": "Main Character",
+"text": "Why didn't you tell me?",
+"w0": 1227,
+"w1": 1231,
+"start": 394.44,
+"end": 395.9
+},
+{
+"i": 176,
+"speaker": "Pikachu",
+"text": "You'd have asked too many questions.",
+"w0": 1232,
+"w1": 1237,
+"start": 395.9,
+"end": 397.78
+},
+{
+"i": 177,
+"speaker": "Narrator",
+"text": "Fair.",
+"w0": 1238,
+"w1": 1238,
+"start": 397.78,
+"end": 398.7
+},
+{
+"i": 178,
+"speaker": "Narrator",
+"text": "Then I noticed Nico standing behind him.",
+"w0": 1239,
+"w1": 1245,
+"start": 398.7,
+"end": 400.72
+},
+{
+"i": 179,
+"speaker": "Narrator",
+"text": "He was holding a bag of laundry.",
+"w0": 1246,
+"w1": 1252,
+"start": 400.72,
+"end": 402.38
+},
+{
+"i": 180,
+"speaker": "Main Character",
+"text": "Wait. Nico? What are you doing here?",
+"w0": 1253,
+"w1": 1259,
+"start": 402.38,
+"end": 406.52
+},
+{
+"i": 181,
+"speaker": "Nico",
+"text": "I saw him sneaking out tonight. Then he messaged me saying he was helping another Pokémon and that I should stay home.",
+"w0": 1260,
+"w1": 1281,
+"start": 406.52,
+"end": 411.64
+},
+{
+"i": 182,
+"speaker": "Nico",
+"text": "So naturally, I followed him.",
+"w0": 1282,
+"w1": 1286,
+"start": 411.64,
+"end": 413.44
+},
+{
+"i": 183,
+"speaker": "Narrator",
+"text": "Pikachu sighed.",
+"w0": 1287,
+"w1": 1288,
+"start": 413.44,
+"end": 414.8
+},
+{
+"i": 184,
+"speaker": "Pikachu",
+"text": "I was trying to keep you out of this. Vex was tracking Ditto, and I didn't want you getting dragged into trouble.",
+"w0": 1289,
+"w1": 1310,
+"start": 414.8,
+"end": 419.32
+},
+{
+"i": 185,
+"speaker": "Narrator",
+"text": "Nico looked at him.",
+"w0": 1311,
+"w1": 1314,
+"start": 419.32,
+"end": 419.9
+},
+{
+"i": 186,
+"speaker": "Nico",
+"text": "You could've just told me.",
+"w0": 1315,
+"w1": 1319,
+"start": 419.9,
+"end": 422.32
+},
+{
+"i": 187,
+"speaker": "Narrator",
+"text": "Pikachu crossed his arms.",
+"w0": 1320,
+"w1": 1323,
+"start": 422.32,
+"end": 423.46
+},
+{
+"i": 188,
+"speaker": "Pikachu",
+"text": "And you would've listened?",
+"w0": 1324,
+"w1": 1327,
+"start": 423.46,
+"end": 424.49
+},
+{
+"i": 189,
+"speaker": "Narrator",
+"text": "Nico held up the laundry bag.",
+"w0": 1328,
+"w1": 1333,
+"start": 424.49,
+"end": 426.5
+},
+{
+"i": 190,
+"speaker": "Nico",
+"text": "Actually, I've been thinking.",
+"w0": 1334,
+"w1": 1337,
+"start": 426.5,
+"end": 428.72
+},
+{
+"i": 191,
+"speaker": "Nico",
+"text": "I learned how to use the washing machine. And I promise I'll never put dirty socks in the shoe cabinet again.",
+"w0": 1338,
+"w1": 1358,
+"start": 428.72,
+"end": 434.12
+},
+{
+"i": 192,
+"speaker": "Narrator",
+"text": "Pikachu stared at him.",
+"w0": 1359,
+"w1": 1362,
+"start": 434.12,
+"end": 435.56
+},
+{
+"i": 193,
+"speaker": "Narrator",
+"text": "For once, he had nothing sarcastic to say.",
+"w0": 1363,
+"w1": 1370,
+"start": 435.56,
+"end": 438.08
+},
+{
+"i": 194,
+"speaker": "Narrator",
+"text": "He'd genuinely been thinking about leaving Nico because he never listened or took responsibility.",
+"w0": 1371,
+"w1": 1384,
+"start": 438.08,
+"end": 442.22
+},
+{
+"i": 195,
+"speaker": "Narrator",
+"text": "But now, Nico was actually trying to change.",
+"w0": 1385,
+"w1": 1392,
+"start": 442.22,
+"end": 445.0
+},
+{
+"i": 196,
+"speaker": "Narrator",
+"text": "Pikachu finally smiled.",
+"w0": 1393,
+"w1": 1395,
+"start": 445.0,
+"end": 446.36
+},
+{
+"i": 197,
+"speaker": "Pikachu",
+"text": "Okay. I'll stay.",
+"w0": 1396,
+"w1": 1398,
+"start": 446.36,
+"end": 448.16
+},
+{
+"i": 198,
+"speaker": "Narrator",
+"text": "Nico smiled back.",
+"w0": 1399,
+"w1": 1401,
+"start": 448.16,
+"end": 449.14
+},
+{
+"i": 199,
+"speaker": "Narrator",
+"text": "Inside the station, a Mr. Mime named Mimo ran the registration desk in a tiny official uniform.",
+"w0": 1402,
+"w1": 1418,
+"start": 449.14,
+"end": 454.66
+},
+{
+"i": 200,
+"speaker": "Narrator",
+"text": "His sign said, All Family Choices Must Be Registered Before Midnight.",
+"w0": 1419,
+"w1": 1429,
+"start": 454.66,
+"end": 458.46
+},
+{
+"i": 201,
+"speaker": "Narrator",
+"text": "Then Aria showed up with Mochi.",
+"w0": 1430,
+"w1": 1435,
+"start": 458.46,
+"end": 460.14
+},
+{
+"i": 202,
+"speaker": "Narrator",
+"text": "Mochi was holding a separation form.",
+"w0": 1436,
+"w1": 1441,
+"start": 460.14,
+"end": 462.18
+},
+{
+"i": 203,
+"speaker": "Main Character",
+"text": "Wait. She's leaving you?",
+"w0": 1442,
+"w1": 1445,
+"start": 462.18,
+"end": 463.55
+},
+{
+"i": 204,
+"speaker": "Narrator",
+"text": "Aria looked embarrassed.",
+"w0": 1446,
+"w1": 1448,
+"start": 463.55,
+"end": 466.32
+},
+{
+"i": 205,
+"speaker": "Mochi",
+"text": "Every decision I make has to involve your dating life! I'm tired!",
+"w0": 1449,
+"w1": 1460,
+"start": 466.32,
+"end": 470.36
+},
+{
+"i": 206,
+"speaker": "Aria",
+"text": "You're the one who keeps judging everyone!",
+"w0": 1461,
+"w1": 1467,
+"start": 470.36,
+"end": 472.24
+},
+{
+"i": 207,
+"speaker": "Mochi",
+"text": "Because you keep choosing people with terrible haircuts!",
+"w0": 1468,
+"w1": 1475,
+"start": 472.24,
+"end": 474.7
+},
+{
+"i": 208,
+"speaker": "Narrator",
+"text": "I tried not to laugh.",
+"w0": 1476,
+"w1": 1480,
+"start": 474.7,
+"end": 476.16
+},
+{
+"i": 209,
+"speaker": "Narrator",
+"text": "I failed.",
+"w0": 1481,
+"w1": 1482,
+"start": 476.16,
+"end": 476.91
+},
+{
+"i": 210,
+"speaker": "Narrator",
+"text": "Aria gave me a look.",
+"w0": 1483,
+"w1": 1487,
+"start": 476.91,
+"end": 477.92
+},
+{
+"i": 211,
+"speaker": "Narrator",
+"text": "I stopped.",
+"w0": 1488,
+"w1": 1489,
+"start": 477.92,
+"end": 479.68
+},
+{
+"i": 212,
+"speaker": "Narrator",
+"text": "Then Aria actually listened.",
+"w0": 1490,
+"w1": 1493,
+"start": 479.68,
+"end": 481.32
+},
+{
+"i": 213,
+"speaker": "Narrator",
+"text": "She apologized and promised to stop asking Mochi to make every decision about her relationships.",
+"w0": 1494,
+"w1": 1508,
+"start": 481.32,
+"end": 485.8
+},
+{
+"i": 214,
+"speaker": "Narrator",
+"text": "Mochi looked at the separation form.",
+"w0": 1509,
+"w1": 1514,
+"start": 485.8,
+"end": 487.26
+},
+{
+"i": 215,
+"speaker": "Narrator",
+"text": "Then she folded it.",
+"w0": 1515,
+"w1": 1518,
+"start": 487.26,
+"end": 488.4
+},
+{
+"i": 216,
+"speaker": "Mochi",
+"text": "Okay. I'll stay.",
+"w0": 1519,
+"w1": 1521,
+"start": 488.4,
+"end": 489.947
+},
+{
+"i": 217,
+"speaker": "Narrator",
+"text": "Aria smiled.",
+"w0": 1522,
+"w1": 1523,
+"start": 489.947,
+"end": 491.16
+},
+{
+"i": 218,
+"speaker": "Mochi",
+"text": "But I'm still not approving Lucas.",
+"w0": 1524,
+"w1": 1529,
+"start": 491.16,
+"end": 492.78
+},
+{
+"i": 219,
+"speaker": "Narrator",
+"text": "Respect.",
+"w0": 1530,
+"w1": 1530,
+"start": 492.78,
+"end": 493.96
+},
+{
+"i": 220,
+"speaker": "Narrator",
+"text": "Meanwhile, Charizard was finishing a video call with a little boy named Eli and his grandma June.",
+"w0": 1531,
+"w1": 1547,
+"start": 493.96,
+"end": 497.9
+},
+{
+"i": 221,
+"speaker": "Narrator",
+"text": "They lived in a small house with a garden and a pond.",
+"w0": 1548,
+"w1": 1559,
+"start": 497.9,
+"end": 500.42
+},
+{
+"i": 222,
+"speaker": "Narrator",
+"text": "No battle arenas.",
+"w0": 1560,
+"w1": 1562,
+"start": 500.42,
+"end": 501.86
+},
+{
+"i": 223,
+"speaker": "Narrator",
+"text": "No competitions.",
+"w0": 1563,
+"w1": 1564,
+"start": 501.86,
+"end": 503.08
+},
+{
+"i": 224,
+"speaker": "Narrator",
+"text": "No pressure to win.",
+"w0": 1565,
+"w1": 1568,
+"start": 503.08,
+"end": 504.48
+},
+{
+"i": 225,
+"speaker": "Narrator",
+"text": "Charizard had been talking to them through the adoption system for weeks.",
+"w0": 1569,
+"w1": 1580,
+"start": 504.48,
+"end": 507.06
+},
+{
+"i": 226,
+"speaker": "Narrator",
+"text": "He liked them.",
+"w0": 1581,
+"w1": 1583,
+"start": 507.06,
+"end": 508.22
+},
+{
+"i": 227,
+"speaker": "Narrator",
+"text": "They liked him.",
+"w0": 1584,
+"w1": 1586,
+"start": 508.22,
+"end": 509.4
+},
+{
+"i": 228,
+"speaker": "Narrator",
+"text": "And he wanted to join their family.",
+"w0": 1587,
+"w1": 1593,
+"start": 509.4,
+"end": 511.16
+},
+{
+"i": 229,
+"speaker": "Narrator",
+"text": "Eli and June had already submitted their part of the adoption application.",
+"w0": 1594,
+"w1": 1605,
+"start": 511.16,
+"end": 514.2
+},
+{
+"i": 230,
+"speaker": "Narrator",
+"text": "Axel walked into the station just as the call ended.",
+"w0": 1606,
+"w1": 1615,
+"start": 514.2,
+"end": 515.87
+},
+{
+"i": 231,
+"speaker": "Axel",
+"text": "You're really leaving?",
+"w0": 1616,
+"w1": 1618,
+"start": 515.87,
+"end": 517.48
+},
+{
+"i": 232,
+"speaker": "Narrator",
+"text": "Charizard nodded.",
+"w0": 1619,
+"w1": 1620,
+"start": 517.48,
+"end": 518.54
+},
+{
+"i": 233,
+"speaker": "Narrator",
+"text": "Axel looked down.",
+"w0": 1621,
+"w1": 1623,
+"start": 518.54,
+"end": 519.7
+},
+{
+"i": 234,
+"speaker": "Narrator",
+"text": "For once, he didn't argue.",
+"w0": 1624,
+"w1": 1628,
+"start": 519.7,
+"end": 521.68
+},
+{
+"i": 235,
+"speaker": "Narrator",
+"text": "He took the transfer acknowledgment form and signed it.",
+"w0": 1629,
+"w1": 1637,
+"start": 521.68,
+"end": 524.0
+},
+{
+"i": 236,
+"speaker": "Axel",
+"text": "Go be happy.",
+"w0": 1638,
+"w1": 1640,
+"start": 524.0,
+"end": 524.94
+},
+{
+"i": 237,
+"speaker": "Narrator",
+"text": "The signature didn't give Axel the power to approve or reject the transfer. It simply confirmed that he'd been informed.",
+"w0": 1641,
+"w1": 1660,
+"start": 524.94,
+"end": 530.22
+},
+{
+"i": 238,
+"speaker": "Narrator",
+"text": "Charizard gave him one last hug.",
+"w0": 1661,
+"w1": 1666,
+"start": 530.22,
+"end": 532.18
+},
+{
+"i": 239,
+"speaker": "Narrator",
+"text": "And that's when it hit me.",
+"w0": 1667,
+"w1": 1672,
+"start": 532.18,
+"end": 533.58
+},
+{
+"i": 240,
+"speaker": "Narrator",
+"text": "Every Pokémon here just wanted something simple.",
+"w0": 1673,
+"w1": 1679,
+"start": 533.58,
+"end": 535.92
+},
+{
+"i": 241,
+"speaker": "Narrator",
+"text": "Pikachu wanted a family that could do laundry.",
+"w0": 1680,
+"w1": 1687,
+"start": 535.92,
+"end": 538.46
+},
+{
+"i": 242,
+"speaker": "Narrator",
+"text": "Mochi wanted to stop managing a love life.",
+"w0": 1688,
+"w1": 1695,
+"start": 538.46,
+"end": 540.98
+},
+{
+"i": 243,
+"speaker": "Narrator",
+"text": "Charizard wanted peace.",
+"w0": 1696,
+"w1": 1698,
+"start": 540.98,
+"end": 542.74
+},
+{
+"i": 244,
+"speaker": "Narrator",
+"text": "And Ditto wanted someone who wouldn't treat him like a weapon.",
+"w0": 1699,
+"w1": 1709,
+"start": 542.74,
+"end": 545.92
+},
+{
+"i": 245,
+"speaker": "Narrator",
+"text": "Ditto stood next to me.",
+"w0": 1710,
+"w1": 1714,
+"start": 545.92,
+"end": 547.02
+},
+{
+"i": 246,
+"speaker": "Ditto",
+"text": "Do you think anyone would want a Ditto?",
+"w0": 1715,
+"w1": 1722,
+"start": 547.02,
+"end": 548.64
+},
+{
+"i": 247,
+"speaker": "Main Character",
+"text": "You can become literally anything.",
+"w0": 1723,
+"w1": 1727,
+"start": 548.64,
+"end": 550.82
+},
+{
+"i": 248,
+"speaker": "Ditto",
+"text": "Yeah. But nobody knows what I actually look like.",
+"w0": 1728,
+"w1": 1736,
+"start": 550.82,
+"end": 553.78
+},
+{
+"i": 249,
+"speaker": "Narrator",
+"text": "That hit way harder than I expected.",
+"w0": 1737,
+"w1": 1743,
+"start": 553.78,
+"end": 555.92
+},
+{
+"i": 250,
+"speaker": "Narrator",
+"text": "Then Mimo called out.",
+"w0": 1744,
+"w1": 1747,
+"start": 555.92,
+"end": 557.42
+},
+{
+"i": 251,
+"speaker": "Mimo",
+"text": "Final transfer registration. Please approach the desk.",
+"w0": 1748,
+"w1": 1754,
+"start": 557.42,
+"end": 560.34
+},
+{
+"i": 252,
+"speaker": "Narrator",
+"text": "Ditto looked at me.",
+"w0": 1755,
+"w1": 1758,
+"start": 560.34,
+"end": 561.78
+},
+{
+"i": 253,
+"speaker": "Ditto",
+"text": "Would you?",
+"w0": 1759,
+"w1": 1760,
+"start": 561.78,
+"end": 562.9
+},
+{
+"i": 254,
+"speaker": "Narrator",
+"text": "He didn't finish.",
+"w0": 1761,
+"w1": 1763,
+"start": 562.9,
+"end": 564.08
+},
+{
+"i": 255,
+"speaker": "Narrator",
+"text": "He didn't have to.",
+"w0": 1764,
+"w1": 1767,
+"start": 564.08,
+"end": 565.8
+},
+{
+"i": 256,
+"speaker": "Main Character",
+"text": "Yeah.",
+"w0": 1768,
+"w1": 1768,
+"start": 565.8,
+"end": 566.28
+},
+{
+"i": 257,
+"speaker": "Ditto",
+"text": "Really?",
+"w0": 1769,
+"w1": 1769,
+"start": 566.28,
+"end": 567.68
+},
+{
+"i": 258,
+"speaker": "Main Character",
+"text": "You're already in my bedroom. Might as well make it official.",
+"w0": 1770,
+"w1": 1780,
+"start": 567.68,
+"end": 570.82
+},
+{
+"i": 259,
+"speaker": "Narrator",
+"text": "He grinned.",
+"w0": 1781,
+"w1": 1782,
+"start": 570.82,
+"end": 571.74
+},
+{
+"i": 260,
+"speaker": "Narrator",
+"text": "Then instantly turned into me.",
+"w0": 1783,
+"w1": 1787,
+"start": 571.74,
+"end": 573.8
+},
+{
+"i": 261,
+"speaker": "Ditto",
+"text": "Mom! I ate all the birthday cake!",
+"w0": 1788,
+"w1": 1794,
+"start": 573.8,
+"end": 576.18
+},
+{
+"i": 262,
+"speaker": "Main Character",
+"text": "Stop!",
+"w0": 1795,
+"w1": 1795,
+"start": 576.18,
+"end": 577.74
+},
+{
+"i": 263,
+"speaker": "Narrator",
+"text": "We all rushed to the registration desk.",
+"w0": 1796,
+"w1": 1802,
+"start": 577.74,
+"end": 579.94
+},
+{
+"i": 264,
+"speaker": "Narrator",
+"text": "Nico stood beside Pikachu.",
+"w0": 1803,
+"w1": 1806,
+"start": 579.94,
+"end": 581.36
+},
+{
+"i": 265,
+"speaker": "Narrator",
+"text": "Aria stood beside Mochi.",
+"w0": 1807,
+"w1": 1810,
+"start": 581.36,
+"end": 583.82
+},
+{
+"i": 266,
+"speaker": "Narrator",
+"text": "Axel stood beside Charizard.",
+"w0": 1811,
+"w1": 1814,
+"start": 583.82,
+"end": 585.64
+},
+{
+"i": 267,
+"speaker": "Narrator",
+"text": "And I stood beside Ditto.",
+"w0": 1815,
+"w1": 1819,
+"start": 585.64,
+"end": 587.4
+},
+{
+"i": 268,
+"speaker": "Narrator",
+"text": "I signed the new family application.",
+"w0": 1820,
+"w1": 1825,
+"start": 587.4,
+"end": 589.72
+},
+{
+"i": 269,
+"speaker": "Narrator",
+"text": "Ditto confirmed his choice on the registration screen.",
+"w0": 1826,
+"w1": 1833,
+"start": 589.72,
+"end": 592.04
+},
+{
+"i": 270,
+"speaker": "Narrator",
+"text": "Then a familiar voice echoed through the station.",
+"w0": 1834,
+"w1": 1841,
+"start": 592.04,
+"end": 594.34
+},
+{
+"i": 271,
+"speaker": "Vex",
+"text": "There you are!",
+"w0": 1842,
+"w1": 1844,
+"start": 594.34,
+"end": 595.98
+},
+{
+"i": 272,
+"speaker": "Narrator",
+"text": "Vex.",
+"w0": 1845,
+"w1": 1845,
+"start": 595.98,
+"end": 596.84
+},
+{
+"i": 273,
+"speaker": "Narrator",
+"text": "He had followed the tracking signal all the way from the mall.",
+"w0": 1846,
+"w1": 1857,
+"start": 596.84,
+"end": 599.56
+},
+{
+"i": 274,
+"speaker": "Narrator",
+"text": "He marched toward Ditto.",
+"w0": 1858,
+"w1": 1861,
+"start": 599.56,
+"end": 601.0
+},
+{
+"i": 275,
+"speaker": "Vex",
+"text": "You're not going anywhere!",
+"w0": 1862,
+"w1": 1865,
+"start": 601.0,
+"end": 602.07
+},
+{
+"i": 276,
+"speaker": "Narrator",
+"text": "Mimo stepped between them.",
+"w0": 1866,
+"w1": 1869,
+"start": 602.07,
+"end": 604.34
+},
+{
+"i": 277,
+"speaker": "Mimo",
+"text": "Family Choice Night gives every Pokémon the right to choose a new family. You cannot block a transfer just because you disagree with the decision.",
+"w0": 1870,
+"w1": 1894,
+"start": 604.34,
+"end": 610.18
+},
+{
+"i": 278,
+"speaker": "Narrator",
+"text": "Vex looked furious.",
+"w0": 1895,
+"w1": 1897,
+"start": 610.18,
+"end": 611.66
+},
+{
+"i": 279,
+"speaker": "Vex",
+"text": "He stole my championship badge!",
+"w0": 1898,
+"w1": 1902,
+"start": 611.66,
+"end": 613.72
+},
+{
+"i": 280,
+"speaker": "Narrator",
+"text": "Ditto slowly reached into his hoodie pocket.",
+"w0": 1903,
+"w1": 1909,
+"start": 613.72,
+"end": 615.84
+},
+{
+"i": 281,
+"speaker": "Narrator",
+"text": "He pulled out the badge and placed it on the desk.",
+"w0": 1910,
+"w1": 1920,
+"start": 615.84,
+"end": 618.46
+},
+{
+"i": 282,
+"speaker": "Ditto",
+"text": "I took it. You can have it back. I'm not taking anything else from you.",
+"w0": 1921,
+"w1": 1935,
+"start": 618.46,
+"end": 621.56
+},
+{
+"i": 283,
+"speaker": "Narrator",
+"text": "For once, Vex had nothing to say.",
+"w0": 1936,
+"w1": 1942,
+"start": 621.56,
+"end": 624.64
+},
+{
+"i": 284,
+"speaker": "Narrator",
+"text": "Mimo checked the applications.",
+"w0": 1943,
+"w1": 1946,
+"start": 624.64,
+"end": 626.3
+},
+{
+"i": 285,
+"speaker": "Mimo",
+"text": "All choices are ready.",
+"w0": 1947,
+"w1": 1950,
+"start": 626.3,
+"end": 627.64
+},
+{
+"i": 286,
+"speaker": "Narrator",
+"text": "The clock started.",
+"w0": 1951,
+"w1": 1953,
+"start": 627.64,
+"end": 628.94
+},
+{
+"i": 287,
+"speaker": "Narrator",
+"text": "Ten.",
+"w0": 1954,
+"w1": 1954,
+"start": 628.94,
+"end": 630.02
+},
+{
+"i": 288,
+"speaker": "Narrator",
+"text": "Nine.",
+"w0": 1955,
+"w1": 1955,
+"start": 630.02,
+"end": 631.1
+},
+{
+"i": 289,
+"speaker": "Narrator",
+"text": "Eight.",
+"w0": 1956,
+"w1": 1956,
+"start": 631.1,
+"end": 632.18
+},
+{
+"i": 290,
+"speaker": "Narrator",
+"text": "Seven.",
+"w0": 1957,
+"w1": 1957,
+"start": 632.18,
+"end": 633.26
+},
+{
+"i": 291,
+"speaker": "Narrator",
+"text": "Six.",
+"w0": 1958,
+"w1": 1958,
+"start": 633.26,
+"end": 634.34
+},
+{
+"i": 292,
+"speaker": "Narrator",
+"text": "Five.",
+"w0": 1959,
+"w1": 1959,
+"start": 634.34,
+"end": 635.42
+},
+{
+"i": 293,
+"speaker": "Narrator",
+"text": "Four.",
+"w0": 1960,
+"w1": 1960,
+"start": 635.42,
+"end": 636.5
+},
+{
+"i": 294,
+"speaker": "Narrator",
+"text": "Three.",
+"w0": 1961,
+"w1": 1961,
+"start": 636.5,
+"end": 637.58
+},
+{
+"i": 295,
+"speaker": "Narrator",
+"text": "Two.",
+"w0": 1962,
+"w1": 1962,
+"start": 637.58,
+"end": 638.66
+},
+{
+"i": 296,
+"speaker": "Narrator",
+"text": "One.",
+"w0": 1963,
+"w1": 1963,
+"start": 638.66,
+"end": 639.74
+},
+{
+"i": 297,
+"speaker": "Narrator",
+"text": "Family Choice Night registration complete.",
+"w0": 1964,
+"w1": 1968,
+"start": 639.74,
+"end": 641.68
+},
+{
+"i": 298,
+"speaker": "Narrator",
+"text": "Charizard. Transfer to Eli approved.",
+"w0": 1969,
+"w1": 1973,
+"start": 641.68,
+"end": 644.18
+},
+{
+"i": 299,
+"speaker": "Narrator",
+"text": "Pikachu. Staying with Nico.",
+"w0": 1974,
+"w1": 1977,
+"start": 644.18,
+"end": 646.68
+},
+{
+"i": 300,
+"speaker": "Narrator",
+"text": "Mochi. Staying with Aria.",
+"w0": 1978,
+"w1": 1981,
+"start": 646.68,
+"end": 649.14
+},
+{
+"i": 301,
+"speaker": "Narrator",
+"text": "Ditto. New family approved. Trainer bond confirmed.",
+"w0": 1982,
+"w1": 1988,
+"start": 649.14,
+"end": 653.14
+},
+{
+"i": 302,
+"speaker": "Narrator",
+"text": "The tracking band beeped.",
+"w0": 1989,
+"w1": 1992,
+"start": 653.14,
+"end": 654.36
+},
+{
+"i": 303,
+"speaker": "Narrator",
+"text": "Its light turned green.",
+"w0": 1993,
+"w1": 1996,
+"start": 654.36,
+"end": 655.94
+},
+{
+"i": 304,
+"speaker": "Narrator",
+"text": "Then it unlocked and fell off Ditto's wrist.",
+"w0": 1997,
+"w1": 2004,
+"start": 655.94,
+"end": 658.22
+},
+{
+"i": 305,
+"speaker": "Narrator",
+"text": "Ditto picked it up.",
+"w0": 2005,
+"w1": 2008,
+"start": 658.22,
+"end": 659.36
+},
+{
+"i": 306,
+"speaker": "Narrator",
+"text": "Looked at Vex.",
+"w0": 2009,
+"w1": 2011,
+"start": 659.36,
+"end": 660.76
+},
+{
+"i": 307,
+"speaker": "Narrator",
+"text": "And tossed it straight into the trash.",
+"w0": 2012,
+"w1": 2018,
+"start": 660.76,
+"end": 662.6
+},
+{
+"i": 308,
+"speaker": "Ditto",
+"text": "Goodbye, Vex!",
+"w0": 2019,
+"w1": 2020,
+"start": 662.6,
+"end": 663.84
+},
+{
+"i": 309,
+"speaker": "Narrator",
+"text": "Everyone cheered.",
+"w0": 2021,
+"w1": 2022,
+"start": 663.84,
+"end": 665.18
+},
+{
+"i": 310,
+"speaker": "Narrator",
+"text": "Ditto was officially mine.",
+"w0": 2023,
+"w1": 2026,
+"start": 665.18,
+"end": 667.14
+},
+{
+"i": 311,
+"speaker": "Narrator",
+"text": "I thought that was the end of the craziest birthday ever.",
+"w0": 2027,
+"w1": 2037,
+"start": 667.14,
+"end": 669.68
+},
+{
+"i": 312,
+"speaker": "Narrator",
+"text": "Nope.",
+"w0": 2038,
+"w1": 2038,
+"start": 669.68,
+"end": 670.66
+},
+{
+"i": 313,
+"speaker": "Narrator",
+"text": "My mom was waiting in the kitchen.",
+"w0": 2039,
+"w1": 2045,
+"start": 670.66,
+"end": 672.5
+},
+{
+"i": 314,
+"speaker": "Narrator",
+"text": "She looked at me.",
+"w0": 2046,
+"w1": 2049,
+"start": 672.5,
+"end": 673.54
+},
+{
+"i": 315,
+"speaker": "Narrator",
+"text": "Looked at Ditto.",
+"w0": 2050,
+"w1": 2052,
+"start": 673.54,
+"end": 674.8
+},
+{
+"i": 316,
+"speaker": "Narrator",
+"text": "Then looked at the empty cake box.",
+"w0": 2053,
+"w1": 2059,
+"start": 674.8,
+"end": 676.84
+},
+{
+"i": 317,
+"speaker": "Mom",
+"text": "Who ate the rest of the cake?",
+"w0": 2060,
+"w1": 2066,
+"start": 676.84,
+"end": 678.24
+},
+{
+"i": 318,
+"speaker": "Narrator",
+"text": "Before I could speak, Ditto transformed into me.",
+"w0": 2067,
+"w1": 2074,
+"start": 678.24,
+"end": 681.44
+},
+{
+"i": 319,
+"speaker": "Narrator",
+"text": "Same face.",
+"w0": 2075,
+"w1": 2076,
+"start": 681.44,
+"end": 683.06
+},
+{
+"i": 320,
+"speaker": "Narrator",
+"text": "Same voice.",
+"w0": 2077,
+"w1": 2078,
+"start": 683.06,
+"end": 684.48
+},
+{
+"i": 321,
+"speaker": "Narrator",
+"text": "Same everything.",
+"w0": 2079,
+"w1": 2080,
+"start": 684.48,
+"end": 685.9
+},
+{
+"i": 322,
+"speaker": "Narrator",
+"text": "He pointed straight at me.",
+"w0": 2081,
+"w1": 2085,
+"start": 685.9,
+"end": 686.94
+},
+{
+"i": 323,
+"speaker": "Ditto",
+"text": "He did it.",
+"w0": 2086,
+"w1": 2088,
+"start": 686.94,
+"end": 688.18
+},
+{
+"i": 324,
+"speaker": "Main Character",
+"text": "What?",
+"w0": 2089,
+"w1": 2089,
+"start": 688.18,
+"end": 689.46
+},
+{
+"i": 325,
+"speaker": "Narrator",
+"text": "My mom looked at both of us.",
+"w0": 2090,
+"w1": 2096,
+"start": 689.46,
+"end": 691.2
+},
+{
+"i": 326,
+"speaker": "Mom",
+"text": "Both of you. To your room. Now.",
+"w0": 2097,
+"w1": 2103,
+"start": 691.2,
+"end": 693.76
+},
+{
+"i": 327,
+"speaker": "Narrator",
+"text": "Ditto leaned over and whispered.",
+"w0": 2104,
+"w1": 2108,
+"start": 693.76,
+"end": 695.54
+},
+{
+"i": 328,
+"speaker": "Ditto",
+"text": "Still worth it.",
+"w0": 2109,
+"w1": 2111,
+"start": 695.54,
+"end": 697.08
+},
+{
+"i": 329,
+"speaker": "Narrator",
+"text": "And honestly?",
+"w0": 2112,
+"w1": 2113,
+"start": 697.08,
+"end": 697.86
+},
+{
+"i": 330,
+"speaker": "Narrator",
+"text": "I think I just adopted the biggest troublemaker in town.",
+"w0": 2114,
+"w1": 2123,
+"start": 697.86,
+"end": 700.19
+}
+]

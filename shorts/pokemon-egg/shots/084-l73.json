@@ -1,0 +1,90 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "surprised"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "wall_sign",
+   "at": [
+    0,
+    2.8,
+    -2.5
+   ],
+   "text": "POKEMON\nHOME MARKET",
+   "name": "neon",
+   "trim": "#ff3fa4"
+  },
+  {
+   "thing": "wall_sign",
+   "at": [
+    -2.4,
+    2,
+    -2.5
+   ],
+   "text": "FIND A\nNEW FAMILY",
+   "trim": "#37d6ff"
+  }
+ ],
+ "effects": [
+  {
+   "effect": "glow",
+   "on": "neon",
+   "colour": "#ff3fa4"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0,
+     1.9,
+     5.5
+    ],
+    "look": [
+     0,
+     2.6,
+     -2.5
+    ],
+    "fov": 40,
+    "focus": "mc"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.3,
+     2.2,
+     4.5
+    ],
+    "look": [
+     0,
+     2.8,
+     -2.5
+    ],
+    "fov": 38,
+    "focus": "mc"
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "place": "living_room",
+ "time": "golden",
+ "figures": [
+  {
+   "who": "aria",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "eevee",
+   "name": "eevee",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "stern"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "note_card",
+   "at": [
+    0,
+    1.1,
+    0.8
+   ],
+   "text": "MANAGER"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "aria",
+    "include": [
+     "aria",
+     "eevee"
+    ],
+    "framing": "whole_body",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "aria",
+    "include": [
+     "aria",
+     "eevee"
+    ],
+    "framing": "whole_body",
+    "side": 8
+   }
+  ]
+ }
+}

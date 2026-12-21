@@ -1,0 +1,37 @@
+{
+ "about": "a black wrist band with a blinking red light",
+ "ground": false,
+ "parts": [
+  {
+   "name": "band",
+   "size": [
+    0.14,
+    0.05,
+    0.14
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "colour": "#23262e"
+  },
+  {
+   "name": "light",
+   "size": [
+    0.05,
+    0.03,
+    0.05
+   ],
+   "at": [
+    0,
+    0.04,
+    0
+   ],
+   "colour": "#ff3030",
+   "shape": "ball",
+   "look": "glow",
+   "on": "band"
+  }
+ ]
+}

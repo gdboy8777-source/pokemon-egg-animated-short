@@ -1,0 +1,53 @@
+{
+ "place": "room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.589,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shout"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  },
+  {
+   "who": "ditto_me",
+   "at": [
+    0.589,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mc",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

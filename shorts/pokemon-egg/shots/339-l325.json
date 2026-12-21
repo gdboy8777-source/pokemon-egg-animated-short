@@ -1,0 +1,101 @@
+{
+ "place": "room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mom",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "look",
+     "target": "mc"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "stern"
+    ]
+   ]
+  },
+  {
+   "who": "mc",
+   "at": [
+    -0.744,
+    -1.1
+   ],
+   "facing": 10,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "scared"
+    ]
+   ]
+  },
+  {
+   "who": "ditto_me",
+   "at": [
+    0.744,
+    -1.1
+   ],
+   "facing": -10,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.6,
+     1.8,
+     3.9
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mom"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.504,
+     1.704,
+     3.1959999999999997
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mom"
+   }
+  ]
+ }
+}

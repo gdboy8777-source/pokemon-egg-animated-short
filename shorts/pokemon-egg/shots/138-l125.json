@@ -1,0 +1,82 @@
+{
+ "place": "shop_inside",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "nurse",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "worried"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "tv",
+   "at": [
+    0,
+    1.5,
+    -2.8
+   ],
+   "text": "ERROR\nUNKNOWN"
+  }
+ ],
+ "effects": [
+  {
+   "effect": "glow",
+   "at": [
+    0,
+    1.5,
+    -2.7
+   ],
+   "colour": "#ff5a5a"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.8,
+     2,
+     4.4
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "nurse"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.672,
+     1.8719999999999999,
+     3.6160000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "nurse"
+   }
+  ]
+ }
+}

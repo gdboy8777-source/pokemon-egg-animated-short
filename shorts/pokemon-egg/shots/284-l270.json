@@ -1,0 +1,147 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "surprised"
+    ]
+   ]
+  },
+  {
+   "who": "ditto_h",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "surprised"
+    ]
+   ]
+  },
+  {
+   "who": "nico",
+   "at": [
+    -0.84,
+    -1.1
+   ],
+   "facing": 10,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "surprised"
+    ]
+   ]
+  },
+  {
+   "who": "pika_h",
+   "at": [
+    0.84,
+    -1.1
+   ],
+   "facing": -10,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "surprised"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "ears_yellow",
+   "name": "pika_h_ears_yellow",
+   "on": "pika_h.head",
+   "at": [
+    0,
+    0.38,
+    0
+   ]
+  },
+  {
+   "build": "tail_bolt",
+   "name": "pika_h_tail_bolt",
+   "on": "pika_h.hips",
+   "at": [
+    0,
+    0,
+    -0.25
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "shake"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.8,
+     2,
+     4.4
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mc"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.672,
+     1.8719999999999999,
+     3.6160000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mc"
+   }
+  ]
+ }
+}

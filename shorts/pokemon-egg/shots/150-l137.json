@@ -1,0 +1,50 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "builds": [
+  {
+   "build": "jigglypuff",
+   "name": "jigglypuff",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "jump"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "crate",
+   "at": [
+    0,
+    0.1
+   ],
+   "scale": 1.1
+  }
+ ],
+ "sounds": [
+  {
+   "at": 0.6,
+   "sound": "boing"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "jigglypuff",
+  "framing": "whole_body",
+  "to": "waist_up",
+  "side": -12
+ }
+}

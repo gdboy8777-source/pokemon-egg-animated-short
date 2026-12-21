@@ -1,0 +1,6 @@
+{
+ "place": "street",
+ "time": "noon",
+ "figures": [{"who": "sam", "at": [0, 0], "facing": 8, "moves": [{"at": 0, "move": "wave"}], "faces": [[0, "happy"]]}],
+ "camera": {"move": "push_in", "on": "sam"}
+}

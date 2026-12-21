@@ -1,0 +1,45 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "figures": [
+  {
+   "who": "vex",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shout"
+    },
+    {
+     "at": 0.2,
+     "move": "point",
+     "target": "camera"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "words",
+   "on": "vex",
+   "text": "COME BACK!"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "vex",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

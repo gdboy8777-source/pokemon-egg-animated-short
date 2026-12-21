@@ -1,0 +1,81 @@
+{
+ "place": "living_room",
+ "time": "golden",
+ "figures": [
+  {
+   "who": "eli",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "wave"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  },
+  {
+   "who": "june",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "wave"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "tv",
+   "at": [
+    0,
+    1.4,
+    -2.7
+   ],
+   "text": "VIDEO CALL"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "eli",
+    "include": [
+     "eli",
+     "june"
+    ],
+    "framing": "waist_up",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "eli",
+    "include": [
+     "eli",
+     "june"
+    ],
+    "framing": "chest_up",
+    "side": 8
+   }
+  ]
+ }
+}

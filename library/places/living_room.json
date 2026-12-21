@@ -1,0 +1,26 @@
+{
+ "about": "A living room with a fireplace. The back wall is at z -3, the left wall at x -3.8, the right wall at x 3.8. The sofa is on the left, the bookcase on the right. Figures stand between x -1.6 and x 1.8, z -1.4 to z 1.2. The camera stays at z 4.6 or nearer.",
+ "ambience": "room",
+ "indoors": true,
+ "ceiling": 3.5,
+ "ground": [{"surface": "boards", "size": [16, 14], "at": [0, 1]}],
+ "things": [
+  {"thing": "wall", "at": [0, -3], "size": [16, 3.6, 0.15], "colour": "#7fa8a0", "text": "plaster"},
+  {"thing": "wall", "at": [-3.8, 1], "turn": 90, "size": [14, 3.6, 0.15], "colour": "#d8b98a", "text": "plaster"},
+  {"thing": "wall", "at": [3.8, 1], "turn": -90, "size": [14, 3.6, 0.15], "colour": "#d8b98a", "text": "plaster"},
+  {"thing": "fireplace", "at": [0.1, -2.75]},
+  {"thing": "clock", "at": [0.1, 2.45, -2.5]},
+  {"thing": "trophy", "at": [-0.65, 1.59, -2.65]},
+  {"thing": "plant", "at": [0.8, 1.59, -2.65], "scale": 0.55},
+  {"thing": "view_window", "at": [-2.2, 1.85, -2.98], "text": "#c8452f"},
+  {"thing": "sofa", "at": [-2.7, -1.1], "turn": 62},
+  {"thing": "shelf", "at": [2.5, -2.75], "size": [1.7, 2.3, 0.4]},
+  {"thing": "lamp", "at": [-3.2, -2.4]},
+  {"thing": "rug", "at": [0, -0.1], "size": [3.6, 0, 2.4], "colour": "#a85648"},
+  {"thing": "table", "at": [2.7, -0.6], "size": [1, 0.55, 0.8]},
+  {"thing": "cup", "at": [2.5, 0.55, -0.5]},
+  {"thing": "book", "at": [2.9, 0.55, -0.7], "turn": 20},
+  {"thing": "plant", "at": [3.3, 0.9], "scale": 1.3},
+  {"thing": "picture", "at": [3.74, 1.95, -0.6], "turn": -90}
+ ]
+}

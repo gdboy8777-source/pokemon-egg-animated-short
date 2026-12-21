@@ -1,0 +1,44 @@
+{
+ "place": "street",
+ "time": "morning",
+ "builds": [
+  {
+   "build": "pikachu",
+   "name": "pikachu",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "sleepy"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "puff",
+   "at": [
+    0,
+    0.3,
+    0
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "pikachu",
+  "framing": "whole_body",
+  "to": "waist_up",
+  "side": -12
+ }
+}

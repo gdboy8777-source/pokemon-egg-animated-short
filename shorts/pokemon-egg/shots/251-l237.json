@@ -1,0 +1,44 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "axel",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "thinking"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "note_card",
+   "at": [
+    0,
+    1.2,
+    0.9
+   ],
+   "text": "INFORMED"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "axel",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

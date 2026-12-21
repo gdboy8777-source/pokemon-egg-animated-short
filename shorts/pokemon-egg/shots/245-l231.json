@@ -1,0 +1,75 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "zard_h",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "sad"
+    ]
+   ]
+  },
+  {
+   "who": "axel",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "talk"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "sad"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "wings_dragon",
+   "name": "zard_h_wings_dragon",
+   "on": "zard_h.body",
+   "at": [
+    0,
+    0.1,
+    -0.3
+   ]
+  },
+  {
+   "build": "tail_flame",
+   "name": "zard_h_tail_flame",
+   "on": "zard_h.hips",
+   "at": [
+    0,
+    0,
+    -0.25
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "axel",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

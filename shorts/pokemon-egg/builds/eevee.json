@@ -1,0 +1,176 @@
+{
+ "about": "fluffy brown fox-like creature, big ears, cream collar fur, bushy tail",
+ "parts": [
+  {
+   "name": "body",
+   "size": [
+    0.4,
+    0.4,
+    0.62
+   ],
+   "at": [
+    0,
+    0.4,
+    0
+   ],
+   "colour": "#b57a3c",
+   "look": "fur"
+  },
+  {
+   "name": "collar",
+   "size": [
+    0.46,
+    0.3,
+    0.2
+   ],
+   "at": [
+    0,
+    0.5,
+    0.3
+   ],
+   "colour": "#f3e2bf",
+   "on": "body",
+   "look": "fur"
+  },
+  {
+   "name": "head",
+   "size": [
+    0.52,
+    0.44,
+    0.44
+   ],
+   "at": [
+    0,
+    0.78,
+    0.36
+   ],
+   "colour": "#b57a3c",
+   "on": "body",
+   "kind": "head",
+   "look": "fur",
+   "face": {
+    "draw": [
+     "eyes",
+     "brows",
+     "mouth"
+    ],
+    "eyes": "round"
+   }
+  },
+  {
+   "name": "ear",
+   "size": [
+    0.14,
+    0.34,
+    0.08
+   ],
+   "at": [
+    0.18,
+    1.1,
+    0.34
+   ],
+   "colour": "#b57a3c",
+   "pair": true,
+   "on": "head",
+   "kind": "ear",
+   "turn": [
+    0,
+    0,
+    -8
+   ]
+  },
+  {
+   "name": "earin",
+   "size": [
+    0.07,
+    0.2,
+    0.09
+   ],
+   "at": [
+    0.18,
+    1.08,
+    0.36
+   ],
+   "colour": "#4b2f1a",
+   "pair": true,
+   "on": "ear"
+  },
+  {
+   "name": "leg",
+   "size": [
+    0.12,
+    0.28,
+    0.12
+   ],
+   "at": [
+    0.14,
+    0.14,
+    0.22
+   ],
+   "colour": "#8e5a28",
+   "pair": true,
+   "on": "body",
+   "kind": "leg"
+  },
+  {
+   "name": "hindleg",
+   "size": [
+    0.12,
+    0.28,
+    0.12
+   ],
+   "at": [
+    0.14,
+    0.14,
+    -0.22
+   ],
+   "colour": "#8e5a28",
+   "pair": true,
+   "on": "body",
+   "kind": "leg"
+  },
+  {
+   "name": "tail",
+   "size": [
+    0.22,
+    0.24,
+    0.5
+   ],
+   "at": [
+    0,
+    0.55,
+    -0.55
+   ],
+   "colour": "#b57a3c",
+   "on": "body",
+   "kind": "tail",
+   "look": "fur",
+   "turn": [
+    -25,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tailtip",
+   "size": [
+    0.24,
+    0.26,
+    0.16
+   ],
+   "at": [
+    0,
+    0.66,
+    -0.82
+   ],
+   "colour": "#f3e2bf",
+   "on": "tail",
+   "look": "fur",
+   "turn": [
+    -25,
+    0,
+    0
+   ]
+  }
+ ]
+}

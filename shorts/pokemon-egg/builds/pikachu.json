@@ -1,0 +1,230 @@
+{
+ "about": "yellow mouse-like creature, long ears with black tips, red cheeks, lightning tail",
+ "parts": [
+  {
+   "name": "body",
+   "size": [
+    0.46,
+    0.5,
+    0.36
+   ],
+   "at": [
+    0,
+    0.46,
+    0
+   ],
+   "colour": "#f7d21f",
+   "look": "fur"
+  },
+  {
+   "name": "belly",
+   "size": [
+    0.34,
+    0.34,
+    0.04
+   ],
+   "at": [
+    0,
+    0.44,
+    0.19
+   ],
+   "colour": "#fbe98a",
+   "on": "body"
+  },
+  {
+   "name": "head",
+   "size": [
+    0.62,
+    0.5,
+    0.5
+   ],
+   "at": [
+    0,
+    0.98,
+    0.04
+   ],
+   "colour": "#f7d21f",
+   "on": "body",
+   "kind": "head",
+   "look": "fur",
+   "face": {
+    "draw": [
+     "eyes",
+     "brows",
+     "mouth"
+    ],
+    "eyes": "round"
+   }
+  },
+  {
+   "name": "ear",
+   "size": [
+    0.12,
+    0.42,
+    0.07
+   ],
+   "at": [
+    0.2,
+    1.4,
+    0
+   ],
+   "colour": "#f7d21f",
+   "pair": true,
+   "on": "head",
+   "kind": "ear",
+   "turn": [
+    0,
+    0,
+    -12
+   ]
+  },
+  {
+   "name": "eartip",
+   "size": [
+    0.12,
+    0.16,
+    0.075
+   ],
+   "at": [
+    0.22,
+    1.54,
+    0
+   ],
+   "colour": "#2a2118",
+   "pair": true,
+   "on": "ear",
+   "turn": [
+    0,
+    0,
+    -12
+   ]
+  },
+  {
+   "name": "cheek",
+   "size": [
+    0.12,
+    0.12,
+    0.05
+   ],
+   "at": [
+    0.25,
+    0.9,
+    0.27
+   ],
+   "colour": "#e8352e",
+   "pair": true,
+   "shape": "ball",
+   "on": "head"
+  },
+  {
+   "name": "arm",
+   "size": [
+    0.11,
+    0.3,
+    0.12
+   ],
+   "at": [
+    0.3,
+    0.5,
+    0.06
+   ],
+   "colour": "#f7d21f",
+   "pair": true,
+   "on": "body",
+   "kind": "arm"
+  },
+  {
+   "name": "leg",
+   "size": [
+    0.14,
+    0.2,
+    0.2
+   ],
+   "at": [
+    0.14,
+    0.1,
+    0.04
+   ],
+   "colour": "#f0c61a",
+   "pair": true,
+   "on": "body",
+   "kind": "leg"
+  },
+  {
+   "name": "tail1",
+   "size": [
+    0.1,
+    0.3,
+    0.06
+   ],
+   "at": [
+    0,
+    0.55,
+    -0.26
+   ],
+   "colour": "#8a5a24",
+   "on": "body",
+   "kind": "tail",
+   "turn": [
+    30,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tail2",
+   "size": [
+    0.34,
+    0.1,
+    0.06
+   ],
+   "at": [
+    0.1,
+    0.8,
+    -0.38
+   ],
+   "colour": "#f7d21f",
+   "on": "tail1",
+   "turn": [
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "name": "tail3",
+   "size": [
+    0.1,
+    0.3,
+    0.06
+   ],
+   "at": [
+    0.24,
+    0.92,
+    -0.4
+   ],
+   "colour": "#f7d21f",
+   "on": "tail1"
+  },
+  {
+   "name": "tail4",
+   "size": [
+    0.42,
+    0.34,
+    0.07
+   ],
+   "at": [
+    0.12,
+    1.14,
+    -0.42
+   ],
+   "colour": "#f7d21f",
+   "on": "tail1",
+   "turn": [
+    0,
+    0,
+    8
+   ]
+  }
+ ]
+}

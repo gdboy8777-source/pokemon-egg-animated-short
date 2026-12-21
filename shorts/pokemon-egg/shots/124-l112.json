@@ -1,0 +1,123 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "builds": [
+  {
+   "build": "ditto",
+   "name": "ditto",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  },
+  {
+   "build": "charizard",
+   "name": "charizard",
+   "at": [
+    -1.47,
+    -0.3
+   ],
+   "facing": 14,
+   "height": 0.7,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  },
+  {
+   "build": "gengar",
+   "name": "gengar",
+   "at": [
+    1.47,
+    -0.3
+   ],
+   "facing": -14,
+   "height": 0.7,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "puff",
+   "at": [
+    -2,
+    0.4,
+    0
+   ]
+  },
+  {
+   "effect": "puff",
+   "at": [
+    2,
+    0.4,
+    0
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.8,
+     2,
+     4.4
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "ditto"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.672,
+     1.8719999999999999,
+     3.6160000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "ditto"
+   }
+  ]
+ }
+}

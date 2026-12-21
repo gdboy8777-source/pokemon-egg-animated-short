@@ -1,0 +1,40 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "ditto_h",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "scared"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "sparks",
+   "on": "ditto_h",
+   "colour": "#e9a6e8"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "ditto_h",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

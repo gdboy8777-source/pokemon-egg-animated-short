@@ -1,0 +1,43 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mimo",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "nod"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "thinking"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "laptop",
+   "at": [
+    0,
+    1,
+    0.4
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mimo",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

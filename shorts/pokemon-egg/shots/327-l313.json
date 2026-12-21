@@ -1,0 +1,42 @@
+{
+ "place": "room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mom",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "stern"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "table",
+   "at": [
+    0,
+    0.2
+   ]
+  }
+ ],
+ "camera": {
+  "move": "pull_out",
+  "on": "mom",
+  "framing": "waist_up",
+  "to": "whole_body",
+  "side": 10
+ }
+}

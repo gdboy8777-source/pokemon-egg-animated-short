@@ -1,0 +1,63 @@
+{
+ "place": "living_room",
+ "time": "golden",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "sparks",
+   "on": "cute"
+  }
+ ],
+ "builds": [
+  {
+   "build": "eevee",
+   "name": "cute",
+   "at": [
+    1,
+    0.6
+   ],
+   "facing": -30,
+   "height": 0.7,
+   "moves": [
+    {
+     "at": 0,
+     "move": "jump"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mc",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

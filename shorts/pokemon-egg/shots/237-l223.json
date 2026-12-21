@@ -1,0 +1,81 @@
+{
+ "place": "park",
+ "time": "golden",
+ "figures": [
+  {
+   "who": "eli",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  },
+  {
+   "who": "june",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "wall_sign",
+   "at": [
+    0,
+    2.2,
+    -2.6
+   ],
+   "text": "NO\nCOMPETITIONS"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "eli",
+    "include": [
+     "eli",
+     "june"
+    ],
+    "framing": "whole_body",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "eli",
+    "include": [
+     "eli",
+     "june"
+    ],
+    "framing": "whole_body",
+    "side": 8
+   }
+  ]
+ }
+}

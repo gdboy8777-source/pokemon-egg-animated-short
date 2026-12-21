@@ -1,0 +1,28 @@
+{
+ "about": "A kitchen. The back wall is at z -2.6, the left wall at x -3.4, the right wall at x 3.6. Figures stand between z -1.6 and z 1. The camera stays at z 4 or nearer.",
+ "ambience": "room",
+ "indoors": true,
+ "ceiling": 3.55,
+ "ground": [{"surface": "boards", "size": [14, 12], "at": [0, 1]}],
+ "things": [
+  {"thing": "wall", "at": [0, -2.6], "size": [14, 3.6, 0.15], "colour": "#e0cba6", "text": "plaster"},
+  {"thing": "wall", "at": [-3.4, 1], "turn": 90, "size": [12, 3.6, 0.15], "colour": "#cfae84", "text": "plaster"},
+  {"thing": "wall", "at": [3.6, 1], "turn": -90, "size": [12, 3.6, 0.15], "colour": "#cfae84", "text": "plaster"},
+  {"thing": "view_window", "at": [-1.7, 1.95, -2.58]},
+  {"thing": "counter", "at": [1.3, -2.22], "size": [3.4, 0.92, 0.66]},
+  {"thing": "stove", "at": [-0.9, -2.22]},
+  {"thing": "fridge", "at": [-2.85, -2.15]},
+  {"thing": "board_shelf", "at": [0.9, 1.78, -2.42], "size": [2.2, 0, 0]},
+  {"thing": "jars", "at": [0.9, 1.81, -2.42], "size": [2, 0, 0]},
+  {"thing": "picture", "at": [2.75, 1.95, -2.55]},
+  {"thing": "clock", "at": [0.1, 2.5, -2.55]},
+  {"thing": "pendant", "at": [0.6, 2.75, -0.9]},
+  {"thing": "cup", "at": [0.5, 0.92, -2.05]},
+  {"thing": "plant", "at": [2.5, 0.92, -2.2], "scale": 0.8},
+  {"thing": "table", "at": [2.2, -0.5], "size": [1.3, 0.78, 0.9]},
+  {"thing": "chair", "at": [2.2, -1.2]},
+  {"thing": "cup", "at": [2, 0.78, -0.4], "colour": "#4f7fc8"},
+  {"thing": "shelf", "at": [-3.2, 0.4], "turn": 90},
+  {"thing": "rug", "at": [0, 0.2], "size": [3, 0, 2], "colour": "#4f7f86"}
+ ]
+}

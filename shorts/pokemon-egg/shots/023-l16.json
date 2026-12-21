@@ -1,0 +1,73 @@
+{
+ "place": "street",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "nico",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "wave"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "pikachu",
+   "name": "pikachu",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "nico",
+    "include": [
+     "nico",
+     "pikachu"
+    ],
+    "framing": "whole_body",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "nico",
+    "include": [
+     "nico",
+     "pikachu"
+    ],
+    "framing": "whole_body",
+    "side": 8
+   }
+  ]
+ }
+}

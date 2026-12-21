@@ -1,0 +1,63 @@
+{
+ "place": "living_room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "vex",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "laptop",
+   "at": [
+    -1.4,
+    0.2,
+    0.2
+   ]
+  },
+  {
+   "thing": "tv",
+   "at": [
+    1.4,
+    1.4,
+    -2.7
+   ],
+   "text": "LIVE"
+  }
+ ],
+ "effects": [
+  {
+   "effect": "glow",
+   "at": [
+    0,
+    1.6,
+    -2
+   ],
+   "colour": "#ff4d5e"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "vex",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "place": "street",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "walk",
+     "to": [
+      0.5,
+      0.6
+     ],
+     "facing": 0
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "worried"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "shell",
+   "at": [
+    0.8,
+    0.4
+   ],
+   "scale": 0.3
+  },
+  {
+   "thing": "shell",
+   "at": [
+    1.4,
+    0.1
+   ],
+   "scale": 0.3
+  }
+ ],
+ "camera": {
+  "move": "follow",
+  "on": "mc",
+  "framing": "waist_up",
+  "side": -20,
+  "to_side": 20
+ }
+}

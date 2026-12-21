@@ -1,0 +1,43 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "figures": [
+  {
+   "who": "nico",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "hold_up"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "embarrassed"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "basket",
+   "at": [
+    0.6,
+    0.5
+   ],
+   "text": "LAUNDRY"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "nico",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "place": "schoolyard",
+ "time": "noon",
+ "builds": [
+  {
+   "build": "charizard",
+   "name": "charizard",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "height": 1.2,
+   "moves": [
+    {
+     "at": 0,
+     "move": "turn",
+     "facing": 170
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "charizard",
+  "framing": "whole_body",
+  "to": "waist_up",
+  "side": -12
+ }
+}

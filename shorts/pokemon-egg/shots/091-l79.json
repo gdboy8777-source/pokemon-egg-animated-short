@@ -1,0 +1,44 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "builds": [
+  {
+   "build": "magikarp",
+   "name": "magikarp",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "crying"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "puff",
+   "at": [
+    0,
+    1.2,
+    0.5
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "magikarp",
+  "framing": "chest_up",
+  "to": "face",
+  "side": -12
+ }
+}

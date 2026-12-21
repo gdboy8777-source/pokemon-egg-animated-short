@@ -1,0 +1,114 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  },
+  {
+   "who": "ditto_h",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "charizard",
+   "name": "charizard",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "height": 1.4,
+   "moves": [
+    {
+     "at": 0,
+     "move": "fly",
+     "height": 4
+    },
+    {
+     "at": 0.4,
+     "move": "fly",
+     "height": 5,
+     "to": [
+      0,
+      -6
+     ]
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     -4,
+     2.2,
+     7
+    ],
+    "look": [
+     0,
+     1.6,
+     0
+    ],
+    "fov": 44,
+    "focus": "charizard"
+   },
+   {
+    "at": "end",
+    "from": [
+     3,
+     4.5,
+     8
+    ],
+    "look": [
+     0,
+     3,
+     -6
+    ],
+    "fov": 44,
+    "focus": "charizard"
+   }
+  ]
+ }
+}

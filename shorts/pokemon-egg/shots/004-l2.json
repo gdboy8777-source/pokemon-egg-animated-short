@@ -1,0 +1,81 @@
+{
+ "place": "living_room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "worried"
+    ]
+   ]
+  },
+  {
+   "who": "mom",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "note_card",
+   "at": [
+    0,
+    1.2,
+    0.6
+   ],
+   "text": "ADOPTION"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "mc",
+    "include": [
+     "mc",
+     "mom"
+    ],
+    "framing": "waist_up",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "mc",
+    "include": [
+     "mc",
+     "mom"
+    ],
+    "framing": "chest_up",
+    "side": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "place": "street",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "nico",
+   "at": [
+    -2.1,
+    -0.3
+   ],
+   "facing": 14,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  },
+  {
+   "who": "aria",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  },
+  {
+   "who": "axel",
+   "at": [
+    2.1,
+    -0.3
+   ],
+   "facing": -14,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "pikachu",
+   "name": "pikachu",
+   "at": [
+    -1.2,
+    -1.1
+   ],
+   "facing": 10,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  },
+  {
+   "build": "eevee",
+   "name": "eevee",
+   "at": [
+    1.2,
+    -1.1
+   ],
+   "facing": -10,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "stern"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0,
+     2.2,
+     8.5
+    ],
+    "look": [
+     0,
+     1,
+     0
+    ],
+    "fov": 46,
+    "focus": "aria"
+   },
+   {
+    "at": "end",
+    "from": [
+     1.2,
+     2,
+     7
+    ],
+    "look": [
+     0,
+     1,
+     0
+    ],
+    "fov": 46,
+    "focus": "aria"
+   }
+  ]
+ }
+}

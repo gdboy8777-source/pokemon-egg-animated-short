@@ -1,0 +1,85 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "point",
+     "target": "magikarp"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "worried"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "magikarp",
+   "name": "magikarp",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "crying"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "placard",
+   "at": [
+    0,
+    1.2,
+    0.8
+   ],
+   "text": "ADOPT ME"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "magikarp",
+    "include": [
+     "magikarp",
+     "mc"
+    ],
+    "framing": "whole_body",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "magikarp",
+    "include": [
+     "magikarp",
+     "mc"
+    ],
+    "framing": "whole_body",
+    "side": 8
+   }
+  ]
+ }
+}

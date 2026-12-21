@@ -1,0 +1,54 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "ditto_h",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shake_head"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  }
+ ],
+ "sounds": [
+  {
+   "at": 0.5,
+   "sound": "click"
+  },
+  {
+   "at": 1.2,
+   "sound": "drip"
+  }
+ ],
+ "builds": [
+  {
+   "build": "tracker",
+   "name": "band",
+   "at": [
+    0.9,
+    0.05,
+    0.4
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "ditto_h",
+  "framing": "whole_body",
+  "to": "waist_up",
+  "side": -12
+ }
+}

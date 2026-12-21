@@ -1,0 +1,38 @@
+{
+ "place": "room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mom",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "point",
+     "target": [
+      1,
+      1.2,
+      2
+     ]
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mom",
+  "framing": "chest_up",
+  "to": "face",
+  "side": -12
+ }
+}

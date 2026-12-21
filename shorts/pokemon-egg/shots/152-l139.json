@@ -1,0 +1,104 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "builds": [
+  {
+   "build": "gengar",
+   "name": "gengar",
+   "at": [
+    1.47,
+    -0.3
+   ],
+   "facing": -14,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "shock"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "ball",
+   "at": [
+    -0.8,
+    0.5
+   ]
+  },
+  {
+   "thing": "ball",
+   "at": [
+    -0.2,
+    0.9
+   ]
+  },
+  {
+   "thing": "ball",
+   "at": [
+    0.6,
+    0.4
+   ]
+  },
+  {
+   "thing": "ball",
+   "at": [
+    0.2,
+    1.2
+   ]
+  },
+  {
+   "thing": "box",
+   "at": [
+    -1,
+    0.3
+   ]
+  }
+ ],
+ "sounds": [
+  {
+   "at": 0.3,
+   "sound": "thud"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.8,
+     2,
+     4.4
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "gengar"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.672,
+     1.8719999999999999,
+     3.6160000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "gengar"
+   }
+  ]
+ }
+}

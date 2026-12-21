@@ -1,0 +1,52 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mimo",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "stern"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "wall_sign",
+   "at": [
+    0,
+    2.4,
+    -3
+   ],
+   "text": "REGISTER BEFORE\nMIDNIGHT"
+  },
+  {
+   "thing": "clock",
+   "at": [
+    2,
+    2.4,
+    -3.1
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mimo",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

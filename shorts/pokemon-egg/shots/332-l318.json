@@ -1,0 +1,80 @@
+{
+ "place": "room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.589,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "shock"
+    ]
+   ]
+  },
+  {
+   "who": "ditto_h",
+   "at": [
+    0.589,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "puff",
+   "at": [
+    0.9,
+    1,
+    0.4
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "mc",
+    "include": [
+     "mc",
+     "ditto_h"
+    ],
+    "framing": "whole_body",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "mc",
+    "include": [
+     "mc",
+     "ditto_h"
+    ],
+    "framing": "whole_body",
+    "side": 8
+   }
+  ]
+ }
+}

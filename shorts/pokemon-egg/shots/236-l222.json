@@ -1,0 +1,91 @@
+{
+ "place": "park",
+ "time": "golden",
+ "figures": [
+  {
+   "who": "eli",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  },
+  {
+   "who": "june",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "wall_sign",
+   "at": [
+    0,
+    2.2,
+    -2.6
+   ],
+   "text": "NO BATTLE\nARENAS"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     -4,
+     2.4,
+     8
+    ],
+    "look": [
+     0.5,
+     1,
+     0
+    ],
+    "fov": 42,
+    "focus": "eli"
+   },
+   {
+    "at": "end",
+    "from": [
+     -3.2800000000000002,
+     2.176,
+     6.72
+    ],
+    "look": [
+     0.5,
+     1,
+     0
+    ],
+    "fov": 42,
+    "focus": "eli"
+   }
+  ]
+ }
+}

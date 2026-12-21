@@ -1,0 +1,102 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.84,
+    -1.1
+   ],
+   "facing": 10,
+   "moves": [
+    {
+     "at": 0,
+     "move": "run",
+     "to": [
+      -1,
+      1
+     ],
+     "facing": 0
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "scared"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "shake"
+  }
+ ],
+ "crowds": [
+  {
+   "count": 22,
+   "area": [
+    -3.2,
+    -2.6,
+    3.2,
+    1.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "recoil"
+    },
+    {
+     "at": 1,
+     "move": "cower"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     [
+      "scared",
+      "shock",
+      "terrified"
+     ]
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.8,
+     2,
+     4.4
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mc"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.672,
+     1.8719999999999999,
+     3.6160000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mc"
+   }
+  ]
+ }
+}

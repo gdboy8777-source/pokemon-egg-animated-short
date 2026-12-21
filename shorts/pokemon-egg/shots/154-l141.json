@@ -1,0 +1,38 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "ditto_h",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "run",
+     "to": [
+      0,
+      0.8
+     ],
+     "facing": 0
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "ditto_h",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

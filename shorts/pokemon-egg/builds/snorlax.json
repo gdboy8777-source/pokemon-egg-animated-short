@@ -1,0 +1,125 @@
+{
+ "about": "huge sleepy blue-green bear with cream belly",
+ "parts": [
+  {
+   "name": "body",
+   "size": [
+    1.3,
+    1.1,
+    1
+   ],
+   "at": [
+    0,
+    0.8,
+    0
+   ],
+   "colour": "#35616d",
+   "look": "fur"
+  },
+  {
+   "name": "belly",
+   "size": [
+    0.9,
+    0.8,
+    0.08
+   ],
+   "at": [
+    0,
+    0.78,
+    0.52
+   ],
+   "colour": "#f2e3bf",
+   "on": "body"
+  },
+  {
+   "name": "head",
+   "size": [
+    0.9,
+    0.62,
+    0.7
+   ],
+   "at": [
+    0,
+    1.6,
+    0.1
+   ],
+   "colour": "#35616d",
+   "on": "body",
+   "kind": "head",
+   "look": "fur",
+   "face": {
+    "draw": [
+     "eyes",
+     "mouth"
+    ],
+    "eyes": "small"
+   }
+  },
+  {
+   "name": "face",
+   "size": [
+    0.6,
+    0.34,
+    0.06
+   ],
+   "at": [
+    0,
+    1.52,
+    0.46
+   ],
+   "colour": "#f2e3bf",
+   "on": "head"
+  },
+  {
+   "name": "ear",
+   "size": [
+    0.2,
+    0.2,
+    0.1
+   ],
+   "at": [
+    0.34,
+    1.98,
+    0
+   ],
+   "colour": "#35616d",
+   "pair": true,
+   "on": "head",
+   "kind": "ear"
+  },
+  {
+   "name": "arm",
+   "size": [
+    0.26,
+    0.6,
+    0.28
+   ],
+   "at": [
+    0.75,
+    0.8,
+    0.15
+   ],
+   "colour": "#35616d",
+   "pair": true,
+   "on": "body",
+   "kind": "arm"
+  },
+  {
+   "name": "leg",
+   "size": [
+    0.3,
+    0.3,
+    0.4
+   ],
+   "at": [
+    0.35,
+    0.15,
+    0.1
+   ],
+   "colour": "#f2e3bf",
+   "pair": true,
+   "on": "body",
+   "kind": "leg"
+  }
+ ]
+}

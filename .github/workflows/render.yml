@@ -1,0 +1,94 @@
+name: Render video
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "stills = quick test pictures, full = whole video + release"
+        default: stills
+      seconds:
+        description: "for stills: seconds to draw"
+        default: "1 40 120 200 330 420 560 690"
+      shards:
+        description: "number of parallel render jobs"
+        default: "20"
+permissions:
+  contents: write
+env:
+  SHORT: shorts/pokemon-egg
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      frames: ${{ steps.m.outputs.frames }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Count frames and split into shards
+        id: m
+        run: |
+          node -e "
+          import('./render/resolve.mjs').then(({resolveShort})=>{
+            const {plan}=resolveShort('$SHORT',{quality:'full',final:true});
+            const n=Number('${{ inputs.shards }}'||20); const size=Math.ceil(plan.frames/n);
+            const m=[]; for(let i=0;i<n;i++){const a=i*size,b=Math.min(plan.frames-1,a+size-1); if(a<=b) m.push({i:String(i).padStart(2,'0'),a,b});}
+            const fs=require('fs'); fs.appendFileSync(process.env.GITHUB_OUTPUT,'matrix='+JSON.stringify({include:m})+'\nframes='+plan.frames+'\n');
+          })"
+  stills:
+    if: ${{ inputs.mode == 'stills' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: System libraries for Chrome
+        run: sudo apt-get update -y && sudo apt-get install -y libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-x11-0 libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libatk-bridge2.0-0 || true
+      - run: cd render && npm ci --ignore-scripts --no-audit --no-fund && node node_modules/@remotion/cli/remotion-cli.js browser ensure
+      - name: Draw test pictures
+        run: node render/short.mjs $SHORT --stills ${{ inputs.seconds }} --name ci-stills || true
+      - uses: actions/upload-artifact@v4
+        with: {name: stills, path: "${{ env.SHORT }}/renders/*", retention-days: 7}
+  shard:
+    if: ${{ inputs.mode == 'full' }}
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: System libraries for Chrome
+        run: sudo apt-get update -y && sudo apt-get install -y libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-x11-0 libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libatk-bridge2.0-0 || true
+      - run: cd render && npm ci --ignore-scripts --no-audit --no-fund && node node_modules/@remotion/cli/remotion-cli.js browser ensure
+      - name: Render frames ${{ matrix.a }}-${{ matrix.b }}
+        run: node render/short.mjs $SHORT --full --final --nomix --frames ${{ matrix.a }} ${{ matrix.b }} --concurrency 3 --name shard-${{ matrix.i }} --out shards
+      - uses: actions/upload-artifact@v4
+        with: {name: "shard-${{ matrix.i }}", path: "shards/shard-${{ matrix.i }}-silent.mp4", retention-days: 3}
+  finish:
+    if: ${{ inputs.mode == 'full' }}
+    needs: shard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: cd render && npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with: {path: shards, pattern: "shard-*", merge-multiple: true}
+      - name: Prepare narration wav
+        run: |
+          sudo apt-get install -y ffmpeg
+          ffmpeg -v error -y -i $SHORT/sound/narration.mp3 -ac 1 -ar 48000 -c:a pcm_s16le $SHORT/sound/voice.wav
+      - name: Join shards and mix sound
+        run: node render/finish.mjs $SHORT shards out/pokemon-egg-1080p.mp4
+      - name: Publish release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v1.0-${{ github.run_number }}" out/pokemon-egg-1080p.mp4 --title "Final video (1920x1080 MP4)" --notes "Rendered on GitHub Actions from this repository. Source: shorts/pokemon-egg"
+      - uses: actions/upload-artifact@v4
+        with: {name: final-video, path: out/pokemon-egg-1080p.mp4, retention-days: 14}

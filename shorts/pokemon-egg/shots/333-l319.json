@@ -1,0 +1,33 @@
+{
+ "place": "room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "ditto_me",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "ditto_me",
+  "framing": "chest_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

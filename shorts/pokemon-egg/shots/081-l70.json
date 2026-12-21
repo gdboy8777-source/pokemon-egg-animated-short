@@ -1,0 +1,74 @@
+{
+ "place": "street",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "look",
+     "target": "camera"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "cone",
+   "at": [
+    -1.2,
+    0.6
+   ]
+  },
+  {
+   "thing": "cone",
+   "at": [
+    1.2,
+    0.6
+   ]
+  },
+  {
+   "thing": "cone",
+   "at": [
+    -0.4,
+    1.4
+   ]
+  },
+  {
+   "thing": "cone",
+   "at": [
+    0.4,
+    1.4
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "lightning",
+   "at": [
+    1,
+    4,
+    -30
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mc",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

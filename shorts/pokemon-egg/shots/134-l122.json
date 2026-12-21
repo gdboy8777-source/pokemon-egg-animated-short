@@ -1,0 +1,82 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "builds": [
+  {
+   "build": "ditto",
+   "name": "ditto",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  },
+  {
+   "build": "egg",
+   "name": "egg",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "puff",
+   "at": [
+    -0.9,
+    0.4,
+    0.4
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "ditto",
+    "include": [
+     "ditto",
+     "egg"
+    ],
+    "framing": "whole_body",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "ditto",
+    "include": [
+     "ditto",
+     "egg"
+    ],
+    "framing": "whole_body",
+    "side": 8
+   }
+  ]
+ }
+}

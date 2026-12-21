@@ -1,0 +1,40 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "builds": [
+  {
+   "build": "snorlax",
+   "name": "snorlax",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "sleepy"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "notes",
+   "on": "snorlax"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "snorlax",
+  "framing": "whole_body",
+  "to": "waist_up",
+  "side": -12
+ }
+}

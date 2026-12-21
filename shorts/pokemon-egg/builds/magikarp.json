@@ -1,0 +1,94 @@
+{
+ "about": "orange fish with a gold whisker and big sad eyes",
+ "ground": true,
+ "parts": [
+  {
+   "name": "body",
+   "size": [
+    0.4,
+    0.55,
+    0.9
+   ],
+   "at": [
+    0,
+    0.45,
+    0
+   ],
+   "colour": "#ef6c2c",
+   "kind": "body",
+   "look": "scales"
+  },
+  {
+   "name": "head",
+   "size": [
+    0.42,
+    0.45,
+    0.4
+   ],
+   "at": [
+    0,
+    0.45,
+    0.5
+   ],
+   "colour": "#ef6c2c",
+   "on": "body",
+   "kind": "head",
+   "face": {
+    "draw": [
+     "eyes",
+     "brows"
+    ],
+    "eyes": "wide",
+    "side": "front"
+   }
+  },
+  {
+   "name": "whisker",
+   "size": [
+    0.35,
+    0.04,
+    0.04
+   ],
+   "at": [
+    0.26,
+    0.4,
+    0.62
+   ],
+   "colour": "#f6e5a0",
+   "pair": true,
+   "on": "head"
+  },
+  {
+   "name": "fin",
+   "size": [
+    0.06,
+    0.3,
+    0.3
+   ],
+   "at": [
+    0,
+    0.82,
+    0
+   ],
+   "colour": "#e8d3a0",
+   "on": "body",
+   "kind": "segment"
+  },
+  {
+   "name": "tail",
+   "size": [
+    0.06,
+    0.5,
+    0.36
+   ],
+   "at": [
+    0,
+    0.45,
+    -0.6
+   ],
+   "colour": "#e8d3a0",
+   "on": "body",
+   "kind": "tail"
+  }
+ ]
+}

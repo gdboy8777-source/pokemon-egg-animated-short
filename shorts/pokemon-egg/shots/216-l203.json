@@ -1,0 +1,53 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "talk"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "surprised"
+    ]
+   ]
+  },
+  {
+   "who": "aria",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "embarrassed"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mc",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

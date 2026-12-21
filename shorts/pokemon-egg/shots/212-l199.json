@@ -1,0 +1,43 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mimo",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "stern"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "podium",
+   "at": [
+    0,
+    0.2
+   ],
+   "text": "MIMO"
+  }
+ ],
+ "camera": {
+  "move": "pull_out",
+  "on": "mimo",
+  "framing": "waist_up",
+  "to": "whole_body",
+  "side": 10
+ }
+}

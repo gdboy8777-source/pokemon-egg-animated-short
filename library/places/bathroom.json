@@ -1,0 +1,22 @@
+{
+ "about": "A bathroom with a tub on the right. The back wall is at z -1.9, the left wall at x -2.2, the right wall at x 2.2. The tub stands at [0.5, -0.9]; its long side faces us and it is filled with foam. Somebody in it sits at [1.0, -0.9] with facing -90, or at [0.0, -0.9] with facing 90. Figures stand between x -1.5 and x 1.4, z 0 to z 0.9. The camera stays at z 4 or nearer.",
+ "ambience": "room",
+ "indoors": true,
+ "ceiling": 3.1,
+ "ground": [{"surface": "tiles", "size": [12, 10], "at": [0, 2], "colour": "#d8c8a4"}],
+ "things": [
+  {"thing": "wall", "at": [0, -1.9], "size": [12, 3.2, 0.15], "colour": "#2f8f94", "text": "tiles"},
+  {"thing": "wall", "at": [-2.2, 1.5], "turn": 90, "size": [10, 3.2, 0.15], "colour": "#efe4c9", "text": "plaster"},
+  {"thing": "wall", "at": [2.2, 1.5], "turn": -90, "size": [10, 3.2, 0.15], "colour": "#efe4c9", "text": "plaster"},
+  {"thing": "bathtub", "at": [0.5, -0.9]},
+  {"thing": "sink", "at": [-1.5, -1.5]},
+  {"thing": "mirror", "at": [-1.5, 1.75, -1.8]},
+  {"thing": "window", "at": [0.6, 2.05, -1.82], "size": [1, 0.8, 0]},
+  {"thing": "towel_rail", "at": [-0.55, 1.6, -1.8], "colour": "#e4573d"},
+  {"thing": "board_shelf", "at": [1.75, 1.45, -1.68], "size": [0.7, 0, 0]},
+  {"thing": "jars", "at": [1.75, 1.47, -1.68]},
+  {"thing": "rug", "at": [0.1, 0.25], "size": [1.5, 0, 0.8], "colour": "#d8452c"},
+  {"thing": "rubber_duck", "at": [0.95, 0.71, -0.45]},
+  {"thing": "plant", "at": [-1.95, -0.4]}
+ ]
+}

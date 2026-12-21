@@ -1,0 +1,66 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    },
+    {
+     "at": 0.8,
+     "move": "recoil"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  },
+  {
+   "who": "ditto_h",
+   "at": [
+    0.84,
+    -1.1
+   ],
+   "facing": -10,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "mc",
+    "framing": "waist_up",
+    "side": -8
+   },
+   {
+    "at": "end",
+    "on": "mc",
+    "framing": "chest_up",
+    "side": 6
+   }
+  ]
+ }
+}

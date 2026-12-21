@@ -1,0 +1,33 @@
+{
+ "about": "An old town square with timber houses on both sides, a fountain in the middle at z -7 and a castle far behind. Figures stand between x -4 and x 4, z -4 to z 6.",
+ "ambience": "town",
+ "ground": [{"surface": "paving", "size": [120, 120], "colour": "#b3a693", "wet": 0.08}],
+ "far": "grass",
+ "backdrop": [{"kind": "hills", "at": [0, -78]}],
+ "things": [
+  {"thing": "castle", "at": [0.5, -66], "scale": 1},
+  {"thing": "timber_house", "at": [-6.6, -3.4], "turn": 52, "text": "INN"},
+  {"thing": "timber_house", "at": [6.8, -3.4], "turn": -52, "colour": "#f0d9a8", "text": "BAKER"},
+  {"thing": "timber_house", "at": [-5.8, -11.5], "turn": 34, "colour": "#e8c7a4"},
+  {"thing": "timber_house", "at": [6, -11.5], "turn": -34},
+  {"thing": "timber_house", "at": [-5.9, -19.5], "turn": 26},
+  {"thing": "timber_house", "at": [6.1, -19.5], "turn": -26, "colour": "#f0d9a8"},
+  {"thing": "timber_house", "at": [-13, 6], "turn": 84, "colour": "#e8c7a4"},
+  {"thing": "timber_house", "at": [13, 6], "turn": -84},
+  {"thing": "house", "at": [-12, 20], "turn": 160},
+  {"thing": "shop", "at": [0, 22], "turn": 180, "text": "MARKET"},
+  {"thing": "house", "at": [12, 20], "turn": 200},
+  {"thing": "fountain", "at": [0.2, -9], "scale": 0.8},
+  {"thing": "stall", "at": [-2.9, -7.2], "turn": 26, "text": "APPLES"},
+  {"thing": "stall", "at": [3.2, -7.2], "turn": -26, "text": "BREAD", "trim": "#2c6fa8"},
+  {"thing": "street_lantern", "at": [-2.7, -4.4]},
+  {"thing": "street_lantern", "at": [2.9, -4.4], "turn": 180},
+  {"thing": "street_lantern", "at": [-3.6, -13]},
+  {"thing": "street_lantern", "at": [4.2, -13], "turn": 180},
+  {"thing": "barrel", "at": [-4.4, -0.6]},
+  {"thing": "crate", "at": [-4.7, 0.3], "turn": 24},
+  {"thing": "barrel", "at": [4.6, -0.5]},
+  {"thing": "bunting", "at": [0, 1.2, -3.4], "size": [12, 3.6, 0]}
+ ],
+ "scatter": [{"kind": "leaves", "count": 140, "area": [-7, -6, 7, 5]}, {"kind": "papers", "count": 8, "area": [-5, -3, 5, 4]}]
+}

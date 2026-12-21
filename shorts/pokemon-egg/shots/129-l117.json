@@ -1,0 +1,83 @@
+{
+ "place": "living_room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "vex",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "point",
+     "target": "ditto"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "stern"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "ditto",
+   "name": "ditto",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "cower"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "scared"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "trophy",
+   "at": [
+    -2,
+    0.4
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "vex",
+    "include": [
+     "vex",
+     "ditto"
+    ],
+    "framing": "whole_body",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "vex",
+    "include": [
+     "vex",
+     "ditto"
+    ],
+    "framing": "whole_body",
+    "side": 8
+   }
+  ]
+ }
+}

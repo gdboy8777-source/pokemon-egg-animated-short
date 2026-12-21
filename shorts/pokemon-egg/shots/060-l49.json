@@ -1,0 +1,48 @@
+{
+ "place": "bedroom",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "look",
+     "target": [
+      -2,
+      1,
+      -2
+     ]
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "surprised"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "chair",
+   "at": [
+    -2,
+    0.2
+   ],
+   "turn": -90
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mc",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

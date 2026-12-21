@@ -1,0 +1,96 @@
+{
+ "place": "park",
+ "time": "golden",
+ "figures": [
+  {
+   "who": "eli",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  },
+  {
+   "who": "june",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "house",
+   "at": [
+    -4,
+    -5
+   ]
+  },
+  {
+   "thing": "fountain",
+   "at": [
+    3,
+    -2
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     4,
+     2.4,
+     9
+    ],
+    "look": [
+     0,
+     1,
+     0
+    ],
+    "fov": 42,
+    "focus": "eli"
+   },
+   {
+    "at": "end",
+    "from": [
+     3.36,
+     2.176,
+     7.5600000000000005
+    ],
+    "look": [
+     0,
+     1,
+     0
+    ],
+    "fov": 42,
+    "focus": "eli"
+   }
+  ]
+ }
+}

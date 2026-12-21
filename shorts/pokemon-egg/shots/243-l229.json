@@ -1,0 +1,87 @@
+{
+ "place": "living_room",
+ "time": "golden",
+ "figures": [
+  {
+   "who": "june",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "nod"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  },
+  {
+   "who": "eli",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "hold_up"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "note_card",
+   "at": [
+    0.5,
+    1,
+    0.9
+   ],
+   "text": "APPLICATION"
+  }
+ ],
+ "effects": [
+  {
+   "effect": "sparks",
+   "on": "eli"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "june",
+    "include": [
+     "june",
+     "eli"
+    ],
+    "framing": "waist_up",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "june",
+    "include": [
+     "june",
+     "eli"
+    ],
+    "framing": "chest_up",
+    "side": 8
+   }
+  ]
+ }
+}

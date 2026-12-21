@@ -1,0 +1,56 @@
+{
+ "place": "street",
+ "time": "night",
+ "builds": [
+  {
+   "build": "egg",
+   "name": "egg",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "drive",
+     "to": [
+      1.5,
+      -1
+     ],
+     "facing": 60
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "wall_sign",
+   "at": [
+    0,
+    2.2,
+    -2.5
+   ],
+   "text": "SECRET\nPOKEMON GROUP"
+  }
+ ],
+ "effects": [
+  {
+   "effect": "sparks",
+   "on": "egg"
+  }
+ ],
+ "camera": {
+  "move": "follow",
+  "on": "egg",
+  "framing": "whole_body",
+  "side": -20,
+  "to_side": 20
+ }
+}

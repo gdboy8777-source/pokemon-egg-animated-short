@@ -1,0 +1,38 @@
+{
+ "about": "a gold championship badge",
+ "ground": false,
+ "parts": [
+  {
+   "name": "disc",
+   "size": [
+    0.2,
+    0.03,
+    0.2
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "colour": "#f2b92e",
+   "shape": "cylinder",
+   "look": "metal"
+  },
+  {
+   "name": "gem",
+   "size": [
+    0.08,
+    0.04,
+    0.08
+   ],
+   "at": [
+    0,
+    0.02,
+    0
+   ],
+   "colour": "#e8352e",
+   "shape": "ball",
+   "on": "disc"
+  }
+ ]
+}

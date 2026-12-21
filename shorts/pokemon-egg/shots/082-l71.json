@@ -1,0 +1,55 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "run",
+     "to": [
+      0.8,
+      1
+     ],
+     "facing": 0
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "determined"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "shop",
+   "at": [
+    0,
+    -3.4
+   ],
+   "text": "OLD MALL"
+  },
+  {
+   "thing": "lamp_post",
+   "at": [
+    -3,
+    -0.5
+   ]
+  }
+ ],
+ "camera": {
+  "move": "follow",
+  "on": "mc",
+  "framing": "whole_body",
+  "side": -20,
+  "to_side": 20
+ }
+}

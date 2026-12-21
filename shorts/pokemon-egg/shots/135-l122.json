@@ -1,0 +1,86 @@
+{
+ "place": "shop_inside",
+ "time": "noon",
+ "builds": [
+  {
+   "build": "egg",
+   "name": "egg",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "crate",
+   "at": [
+    -1.2,
+    0.5
+   ]
+  },
+  {
+   "thing": "gift",
+   "at": [
+    1.2,
+    0.6
+   ]
+  },
+  {
+   "thing": "wall_sign",
+   "at": [
+    0,
+    2.2,
+    -3
+   ],
+   "text": "BIRTHDAY EGG\nDELIVERY"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.8,
+     2,
+     4.4
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "egg"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.672,
+     1.8719999999999999,
+     3.6160000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "egg"
+   }
+  ]
+ }
+}

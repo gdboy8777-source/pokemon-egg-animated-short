@@ -1,0 +1,27 @@
+{
+ "about": "A classroom. The blackboard wall is at z -4, the window wall at x -4.6. Desks stand in rows between z -1.4 and z 2.4, with a free lane at x 0.",
+ "ambience": "room",
+ "indoors": true,
+ "ceiling": 3.75,
+ "ground": [{"surface": "tiles", "size": [16, 16], "at": [0, 1], "colour": "#e3b36a"}],
+ "things": [
+  {"thing": "wall", "at": [0, -4], "size": [16, 3.8, 0.15], "colour": "#bfdcd4", "text": "plaster"},
+  {"thing": "wall", "at": [-4.6, 1], "turn": 90, "size": [14, 3.8, 0.15], "colour": "#f0e2bd", "text": "plaster"},
+  {"thing": "wall", "at": [4.8, 1], "turn": -90, "size": [14, 3.8, 0.15], "colour": "#f0e2bd", "text": "plaster"},
+  {"thing": "blackboard", "at": [0, -3.95], "text": "TODAY:\nbe kind"},
+  {"thing": "view_window", "at": [-4.55, 1.9, -1.6], "turn": 90},
+  {"thing": "view_window", "at": [-4.55, 1.9, 1.6], "turn": 90, "text": "#3f8f6a"},
+  {"thing": "shelf", "at": [3.5, -3.7], "size": [1.8, 1.5, 0.4]},
+  {"thing": "globe", "at": [3.1, 1.5, -3.7]},
+  {"thing": "clock", "at": [2.4, 2.7, -3.95]},
+  {"thing": "picture", "at": [-2.6, 2.1, -3.95]},
+  {"thing": "picture", "at": [-3.6, 2.1, -3.95], "colour": "#f2a66a"},
+  {"thing": "bunting", "at": [0, -0.1, -3.85], "size": [9, 3.5, 0]},
+  {"thing": "desk", "at": [-2.6, -1], "turn": 180, "repeat": {"count": 3, "step": [0, 1.6]}},
+  {"thing": "chair", "at": [-2.6, -0.4], "turn": 180, "repeat": {"count": 3, "step": [0, 1.6]}},
+  {"thing": "desk", "at": [2.6, -1], "turn": 180, "repeat": {"count": 3, "step": [0, 1.6]}},
+  {"thing": "chair", "at": [2.6, -0.4], "turn": 180, "repeat": {"count": 3, "step": [0, 1.6]}},
+  {"thing": "plant", "at": [-4.1, -3.4], "scale": 1.5}
+ ],
+ "scatter": [{"kind": "papers", "count": 14, "area": [-4, -3, 4, 3]}]
+}

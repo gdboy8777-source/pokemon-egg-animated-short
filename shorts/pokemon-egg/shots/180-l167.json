@@ -1,0 +1,80 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "worried"
+    ]
+   ]
+  },
+  {
+   "who": "ditto_h",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "worried"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "clock",
+   "at": [
+    0,
+    2.8,
+    -4
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "mc",
+    "include": [
+     "mc",
+     "ditto_h"
+    ],
+    "framing": "waist_up",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "mc",
+    "include": [
+     "mc",
+     "ditto_h"
+    ],
+    "framing": "chest_up",
+    "side": 8
+   }
+  ]
+ }
+}

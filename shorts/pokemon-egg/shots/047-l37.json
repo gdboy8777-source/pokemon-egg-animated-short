@@ -1,0 +1,44 @@
+{
+ "place": "shop_inside",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "nurse",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "shock"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "tv",
+   "at": [
+    -1.1,
+    1.3,
+    -2.9
+   ],
+   "text": "???"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "nurse",
+  "framing": "chest_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

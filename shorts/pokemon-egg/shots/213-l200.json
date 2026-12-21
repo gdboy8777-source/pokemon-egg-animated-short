@@ -1,0 +1,72 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mimo",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "wall_sign",
+   "at": [
+    0,
+    2.2,
+    -3.1
+   ],
+   "text": "ALL FAMILY CHOICES\nREGISTERED BEFORE MIDNIGHT",
+   "name": "rules"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0,
+     1.9,
+     4.6
+    ],
+    "look": [
+     0,
+     2.2,
+     -3
+    ],
+    "fov": 38,
+    "focus": "mimo"
+   },
+   {
+    "at": "end",
+    "from": [
+     0,
+     1.9,
+     3.8
+    ],
+    "look": [
+     0,
+     2.2,
+     -3
+    ],
+    "fov": 38,
+    "focus": "mimo"
+   }
+  ]
+ }
+}

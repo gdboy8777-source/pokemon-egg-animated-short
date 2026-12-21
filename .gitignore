@@ -1,0 +1,6 @@
+node_modules/
+renders/
+*.wav
+dist/
+.env
+*.token

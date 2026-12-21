@@ -1,0 +1,111 @@
+{
+ "place": "living_room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "vex",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "ditto",
+   "name": "ditto",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "worried"
+    ]
+   ]
+  },
+  {
+   "build": "charizard",
+   "name": "charizard",
+   "at": [
+    0.84,
+    -1.1
+   ],
+   "facing": -10,
+   "height": 0.8,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "sparks",
+   "on": "ditto"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.4,
+     1.8,
+     4.5
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "vex"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.336,
+     1.704,
+     3.7
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "vex"
+   }
+  ]
+ }
+}

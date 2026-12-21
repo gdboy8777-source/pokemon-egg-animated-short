@@ -1,0 +1,49 @@
+{
+ "place": "living_room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "vex",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "cheer"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "trophy",
+   "at": [
+    1.6,
+    0.6
+   ]
+  },
+  {
+   "thing": "trophy",
+   "at": [
+    -1.6,
+    0.6
+   ]
+  }
+ ],
+ "camera": {
+  "move": "orbit",
+  "on": "vex",
+  "framing": "whole_body",
+  "side": -26,
+  "to_side": 26
+ }
+}

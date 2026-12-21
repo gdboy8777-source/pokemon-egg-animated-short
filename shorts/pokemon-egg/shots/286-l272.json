@@ -1,0 +1,39 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "vex",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "glow_eyes",
+   "on": "vex"
+  }
+ ],
+ "camera": {
+  "move": "orbit",
+  "on": "vex",
+  "framing": "whole_body",
+  "side": -26,
+  "to_side": 26
+ }
+}

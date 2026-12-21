@@ -1,0 +1,38 @@
+{
+ "about": "orange tail with a flame",
+ "ground": false,
+ "parts": [
+  {
+   "name": "t",
+   "size": [
+    0.16,
+    0.16,
+    0.7
+   ],
+   "at": [
+    0,
+    0,
+    -0.45
+   ],
+   "colour": "#f08a24",
+   "kind": "tail"
+  },
+  {
+   "name": "f",
+   "size": [
+    0.24,
+    0.32,
+    0.24
+   ],
+   "at": [
+    0,
+    0.15,
+    -0.9
+   ],
+   "colour": "#ffb02e",
+   "on": "t",
+   "shape": "cone",
+   "look": "glow"
+  }
+ ]
+}

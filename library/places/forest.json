@@ -1,0 +1,32 @@
+{
+ "about": "A clearing in a pine forest, with a tent on the left, logs to sit on and a ring of stones for a fire at x 0, z 0. Figures stand around it, between x -3.5 and x 3.5, z -2.6 to z 3. Add the fire as an effect: {\"effect\": \"fire\", \"at\": [0, 0.1, 0], \"size\": 0.7}.",
+ "ambience": "birds",
+ "ground": [{"surface": "grass", "size": [220, 220], "colour": "#4d7338"}, {"surface": "sand", "size": [5.2, 4.2], "at": [0, 0], "lift": 0.012, "colour": "#8a6a48"}],
+ "far": "grass",
+ "backdrop": [{"kind": "hills", "at": [0, -46]}],
+ "things": [
+  {"thing": "campfire", "at": [0, 0]},
+  {"thing": "tent", "at": [-4.2, -3.6], "turn": 34},
+  {"thing": "log", "at": [-1.9, -0.6], "turn": 66, "size": [1.7, 0, 0]},
+  {"thing": "log", "at": [1.9, -0.6], "turn": -66, "size": [1.7, 0, 0]},
+  {"thing": "stump", "at": [3.5, -2.8]},
+  {"thing": "pine", "at": [-10, -7], "scale": 1.05, "colour": "#3f8a5a", "repeat": {"count": 6, "step": [4.1, -0.5]}},
+  {"thing": "pine", "at": [-14, -11.5], "scale": 1.25, "colour": "#357a58", "repeat": {"count": 7, "step": [4.9, 0.3]}},
+  {"thing": "pine", "at": [-18, -17], "scale": 1.45, "colour": "#3d7d6a", "repeat": {"count": 8, "step": [5.3, -0.3]}},
+  {"thing": "pine", "at": [-22, -24], "scale": 1.7, "colour": "#4a8880", "repeat": {"count": 8, "step": [6.3, 0.4]}},
+  {"thing": "pine", "at": [-7.4, -1.4], "scale": 1.4},
+  {"thing": "pine", "at": [7.2, -2.2], "scale": 1.6},
+  {"thing": "pine", "at": [-9.6, 3.4], "scale": 1.7},
+  {"thing": "pine", "at": [9.6, 3], "scale": 1.5},
+  {"thing": "pine", "at": [-12, 13], "scale": 1.8, "repeat": {"count": 6, "step": [4.8, 0.4]}},
+  {"thing": "bush", "at": [4.9, -4.8], "colour": "#3a7036"},
+  {"thing": "bush", "at": [-6.6, -5.4], "colour": "#3a7036"},
+  {"thing": "rock", "at": [5.4, -1.2], "size": [0.6, 0, 0]},
+  {"thing": "mushroom", "at": [2.9, -3.4], "repeat": {"count": 3, "step": [-0.4, -0.2]}}
+ ],
+ "scatter": [
+  {"kind": "tufts", "count": 1600, "area": [-9, -8, 9, 6]},
+  {"kind": "leaves", "count": 260, "area": [-8, -6, 8, 5]},
+  {"kind": "pebbles", "count": 60, "area": [-3, -2.4, 3, 2.6]}
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "place": "street",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "talk"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "shock"
+    ]
+   ]
+  },
+  {
+   "who": "pika_h",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "ears_yellow",
+   "name": "pika_h_ears_yellow",
+   "on": "pika_h.head",
+   "at": [
+    0,
+    0.38,
+    0
+   ]
+  },
+  {
+   "build": "tail_bolt",
+   "name": "pika_h_tail_bolt",
+   "on": "pika_h.hips",
+   "at": [
+    0,
+    0,
+    -0.25
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mc",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

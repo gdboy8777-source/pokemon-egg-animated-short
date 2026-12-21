@@ -1,0 +1,40 @@
+{
+ "place": "room",
+ "time": "noon",
+ "builds": [
+  {
+   "build": "pikachu",
+   "name": "pikachu",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "sparks",
+   "on": "pikachu"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "pikachu",
+  "framing": "whole_body",
+  "to": "waist_up",
+  "side": -12
+ }
+}

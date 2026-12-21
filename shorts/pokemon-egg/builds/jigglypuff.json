@@ -1,0 +1,81 @@
+{
+ "about": "round pink balloon-like creature with a curl of fur",
+ "parts": [
+  {
+   "name": "body",
+   "size": [
+    0.7,
+    0.7,
+    0.64
+   ],
+   "at": [
+    0,
+    0.4,
+    0
+   ],
+   "colour": "#f7b6cf",
+   "shape": "ball",
+   "kind": "head",
+   "look": "fur",
+   "face": {
+    "draw": [
+     "eyes",
+     "brows",
+     "mouth"
+    ],
+    "eyes": "wide"
+   }
+  },
+  {
+   "name": "ear",
+   "size": [
+    0.14,
+    0.22,
+    0.08
+   ],
+   "at": [
+    0.22,
+    0.82,
+    0
+   ],
+   "colour": "#f7b6cf",
+   "pair": true,
+   "shape": "cone",
+   "on": "body",
+   "kind": "ear"
+  },
+  {
+   "name": "curl",
+   "size": [
+    0.14,
+    0.14,
+    0.12
+   ],
+   "at": [
+    0,
+    0.82,
+    0.18
+   ],
+   "colour": "#f7b6cf",
+   "shape": "ball",
+   "on": "body"
+  },
+  {
+   "name": "foot",
+   "size": [
+    0.16,
+    0.1,
+    0.2
+   ],
+   "at": [
+    0.18,
+    0.05,
+    0.1
+   ],
+   "colour": "#f7b6cf",
+   "pair": true,
+   "on": "body",
+   "kind": "leg"
+  }
+ ]
+}

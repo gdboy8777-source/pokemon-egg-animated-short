@@ -1,0 +1,56 @@
+{
+ "place": "shop_inside",
+ "time": "noon",
+ "builds": [
+  {
+   "build": "egg",
+   "name": "egg",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "tv",
+   "at": [
+    0,
+    1.5,
+    -2.8
+   ],
+   "text": "REGISTERED:\nEGG"
+  }
+ ],
+ "effects": [
+  {
+   "effect": "glow",
+   "at": [
+    0,
+    1.5,
+    -2.7
+   ],
+   "colour": "#6fff9a"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "egg",
+  "framing": "whole_body",
+  "to": "waist_up",
+  "side": -12
+ }
+}

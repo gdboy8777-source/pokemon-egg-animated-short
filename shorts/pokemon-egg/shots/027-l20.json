@@ -1,0 +1,52 @@
+{
+ "place": "room",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "nico",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shrug"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "embarrassed"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "boot",
+   "at": [
+    0.6,
+    0.7
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "puff",
+   "at": [
+    0.6,
+    0.7,
+    0.7
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "nico",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

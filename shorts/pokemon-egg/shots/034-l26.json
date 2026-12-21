@@ -1,0 +1,73 @@
+{
+ "place": "schoolyard",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "axel",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "jump"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "determined"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "charizard",
+   "name": "charizard",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "jump"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "annoyed"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "axel",
+    "include": [
+     "axel",
+     "charizard"
+    ],
+    "framing": "whole_body",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "axel",
+    "include": [
+     "axel",
+     "charizard"
+    ],
+    "framing": "whole_body",
+    "side": 8
+   }
+  ]
+ }
+}

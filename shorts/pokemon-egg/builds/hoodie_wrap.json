@@ -1,0 +1,38 @@
+{
+ "about": "a tiny red hoodie wrapped on the egg",
+ "ground": false,
+ "parts": [
+  {
+   "name": "wrap",
+   "size": [
+    0.44,
+    0.3,
+    0.44
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "colour": "#e8574a",
+   "shape": "cylinder",
+   "look": "cloth"
+  },
+  {
+   "name": "hood",
+   "size": [
+    0.2,
+    0.14,
+    0.12
+   ],
+   "at": [
+    0,
+    0.18,
+    -0.2
+   ],
+   "colour": "#d8452c",
+   "on": "wrap",
+   "look": "cloth"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "figures": [
+  {
+   "who": "pika_h",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "look",
+     "target": "camera"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "who": "nico",
+   "at": [
+    -2.1,
+    -0.3
+   ],
+   "facing": 14,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "sad"
+    ]
+   ]
+  },
+  {
+   "who": "aria",
+   "at": [
+    2.1,
+    -0.3
+   ],
+   "facing": -14,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "ears_yellow",
+   "name": "pika_h_ears_yellow",
+   "on": "pika_h.head",
+   "at": [
+    0,
+    0.38,
+    0
+   ]
+  },
+  {
+   "build": "tail_bolt",
+   "name": "pika_h_tail_bolt",
+   "on": "pika_h.hips",
+   "at": [
+    0,
+    0,
+    -0.25
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     3.5,
+     2.6,
+     10
+    ],
+    "look": [
+     0,
+     1.4,
+     0
+    ],
+    "fov": 42,
+    "focus": "pika_h"
+   },
+   {
+    "at": "end",
+    "from": [
+     2.94,
+     2.408,
+     8.4
+    ],
+    "look": [
+     0,
+     1.4,
+     0
+    ],
+    "fov": 42,
+    "focus": "pika_h"
+   }
+  ]
+ }
+}

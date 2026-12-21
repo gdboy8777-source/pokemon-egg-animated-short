@@ -1,0 +1,55 @@
+{
+ "place": "street",
+ "time": "night",
+ "builds": [
+  {
+   "build": "pikachu",
+   "name": "pikachu",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "clock",
+   "at": [
+    0,
+    2.4,
+    -2.6
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "glow",
+   "at": [
+    0,
+    2.4,
+    -2.5
+   ],
+   "colour": "#ffd24a"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "pikachu",
+  "framing": "whole_body",
+  "to": "waist_up",
+  "side": -12
+ }
+}

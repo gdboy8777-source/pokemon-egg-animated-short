@@ -1,0 +1,69 @@
+{
+ "about": "cream pokemon egg with green spots",
+ "parts": [
+  {
+   "name": "shell",
+   "size": [
+    0.38,
+    0.52,
+    0.38
+   ],
+   "at": [
+    0,
+    0.28,
+    0
+   ],
+   "colour": "#f6efd8",
+   "shape": "ball",
+   "kind": "body"
+  },
+  {
+   "name": "spot",
+   "size": [
+    0.12,
+    0.12,
+    0.05
+   ],
+   "at": [
+    0.12,
+    0.34,
+    0.17
+   ],
+   "colour": "#6fbf73",
+   "shape": "ball",
+   "on": "shell"
+  },
+  {
+   "name": "spot2",
+   "size": [
+    0.1,
+    0.1,
+    0.05
+   ],
+   "at": [
+    -0.1,
+    0.2,
+    0.17
+   ],
+   "colour": "#6fbf73",
+   "shape": "ball",
+   "on": "shell"
+  },
+  {
+   "name": "spot3",
+   "size": [
+    0.08,
+    0.08,
+    0.05
+   ],
+   "at": [
+    -0.06,
+    0.46,
+    0.14
+   ],
+   "colour": "#6fbf73",
+   "shape": "ball",
+   "on": "shell"
+  }
+ ]
+}

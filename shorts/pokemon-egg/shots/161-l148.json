@@ -1,0 +1,101 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "vex",
+   "at": [
+    -1.47,
+    -0.3
+   ],
+   "facing": 14,
+   "moves": [
+    {
+     "at": 0,
+     "move": "walk",
+     "to": [
+      -0.6,
+      0.9
+     ],
+     "facing": 20
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "stern"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "vending",
+   "name": "vending",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "crowds": [
+  {
+   "count": 8,
+   "area": [
+    -3,
+    -2.5,
+    3,
+    -1
+   ],
+   "facing": 0,
+   "move": "cower"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.8,
+     2,
+     4.4
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "vex"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.672,
+     1.8719999999999999,
+     3.6160000000000005
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "vex"
+   }
+  ]
+ }
+}

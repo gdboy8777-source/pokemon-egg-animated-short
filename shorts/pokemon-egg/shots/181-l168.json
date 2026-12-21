@@ -1,0 +1,91 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "builds": [
+  {
+   "build": "charizard",
+   "name": "charizard",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "height": 1.4,
+   "moves": [
+    {
+     "at": 0,
+     "move": "fly",
+     "height": 4
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "wall_sign",
+   "at": [
+    0,
+    2.6,
+    -3.5
+   ],
+   "text": "OLD TRAIN\nSTATION"
+  },
+  {
+   "thing": "lamp_post",
+   "at": [
+    -3,
+    -1
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "puff",
+   "at": [
+    0,
+    0.2,
+    0
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     3.5,
+     2.6,
+     10
+    ],
+    "look": [
+     0,
+     1.4,
+     0
+    ],
+    "fov": 42,
+    "focus": "charizard"
+   },
+   {
+    "at": "end",
+    "from": [
+     2.94,
+     2.408,
+     8.4
+    ],
+    "look": [
+     0,
+     1.4,
+     0
+    ],
+    "fov": 42,
+    "focus": "charizard"
+   }
+  ]
+ }
+}

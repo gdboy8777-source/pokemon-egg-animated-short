@@ -1,0 +1,69 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "recoil"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "shock"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "ditto",
+   "name": "ditto",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "jump"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "puff",
+   "at": [
+    0.9,
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "effect": "shake"
+  }
+ ],
+ "camera": {
+  "move": "pull_out",
+  "on": "ditto",
+  "framing": "whole_body",
+  "to": "wide",
+  "side": 10
+ }
+}

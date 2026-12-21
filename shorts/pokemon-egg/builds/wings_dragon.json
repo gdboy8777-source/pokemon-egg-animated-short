@@ -1,0 +1,43 @@
+{
+ "about": "big blue-green dragon wings",
+ "ground": false,
+ "parts": [
+  {
+   "name": "wing",
+   "size": [
+    0.07,
+    0.9,
+    1
+   ],
+   "at": [
+    0.55,
+    0.35,
+    -0.3
+   ],
+   "colour": "#2b8f9a",
+   "pair": true,
+   "kind": "wing",
+   "turn": [
+    0,
+    0,
+    6
+   ]
+  },
+  {
+   "name": "rib",
+   "size": [
+    0.09,
+    0.9,
+    0.07
+   ],
+   "at": [
+    0.6,
+    0.35,
+    -0.3
+   ],
+   "colour": "#f08a24",
+   "pair": true,
+   "on": "wing"
+  }
+ ]
+}

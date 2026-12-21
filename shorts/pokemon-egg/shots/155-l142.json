@@ -1,0 +1,70 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "shock"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "vending",
+   "name": "vending",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "jump"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "puff",
+   "at": [
+    1.1,
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "effect": "sparks",
+   "on": "vending"
+  }
+ ],
+ "camera": {
+  "move": "pull_out",
+  "on": "vending",
+  "framing": "whole_body",
+  "to": "wide",
+  "side": 10
+ }
+}

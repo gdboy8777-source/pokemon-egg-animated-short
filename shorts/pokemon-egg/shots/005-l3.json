@@ -1,0 +1,66 @@
+{
+ "place": "bedroom",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "sad"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "cake",
+   "at": [
+    1.2,
+    0.3
+   ]
+  },
+  {
+   "thing": "balloon",
+   "at": [
+    -1.8,
+    0.3
+   ]
+  },
+  {
+   "thing": "gift",
+   "at": [
+    -0.2,
+    0.9
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "confetti",
+   "at": [
+    0,
+    3,
+    0.5
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mc",
+  "framing": "chest_up",
+  "to": "face",
+  "side": -12
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "about": "A child's bedroom. The back wall is at z -2.6, the left wall at x -3.2, the right wall at x 3.2. The bed is on the right. Figures stand between x -2 and x 1.2, z -1.4 to z 1. The camera stays at z 4 or nearer.",
+ "ambience": "room",
+ "indoors": true,
+ "ceiling": 3.3,
+ "ground": [{"surface": "boards", "size": [14, 12], "at": [0, 1]}],
+ "things": [
+  {"thing": "wall", "at": [0, -2.6], "size": [14, 3.4, 0.15], "colour": "#46708f", "text": "plaster"},
+  {"thing": "wall", "at": [-3.2, 1], "turn": 90, "size": [12, 3.4, 0.15], "colour": "#e9dcc0", "text": "plaster"},
+  {"thing": "wall", "at": [3.2, 1], "turn": -90, "size": [12, 3.4, 0.15], "colour": "#e9dcc0", "text": "plaster"},
+  {"thing": "view_window", "at": [-0.3, 1.9, -2.58], "text": "#e2a33c"},
+  {"thing": "bed", "at": [2.2, -1.2], "colour": "#d8452c"},
+  {"thing": "shelf", "at": [-2.4, -2.36], "size": [1.2, 1.8, 0.36]},
+  {"thing": "globe", "at": [-2.6, 1.83, -2.36], "scale": 0.8},
+  {"thing": "trophy", "at": [-2.1, 1.83, -2.36]},
+  {"thing": "picture", "at": [1.5, 1.95, -2.55], "colour": "#f2a66a"},
+  {"thing": "picture", "at": [2.5, 2.2, -2.55]},
+  {"thing": "lamp", "at": [1.15, -2.2], "colour": "#f1d9a2"},
+  {"thing": "desk", "at": [-2.75, 0.2], "turn": 90},
+  {"thing": "chair", "at": [-2.0, 0.2], "turn": -90},
+  {"thing": "rug", "at": [-0.3, 0], "size": [2.8, 0, 1.9], "colour": "#2f7d72"},
+  {"thing": "ball", "at": [1.0, 0.75]},
+  {"thing": "crate", "at": [-1.35, -2.1], "colour": "#c9483c"},
+  {"thing": "bunting", "at": [0, -0.55, -2.4], "size": [6, 3.4, 0]}
+ ],
+ "scatter": [{"kind": "papers", "count": 8, "area": [-2.6, -1.4, 1.4, 1.6]}]
+}

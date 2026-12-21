@@ -1,0 +1,71 @@
+{
+ "place": "room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "ditto_me",
+   "at": [
+    0.589,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "point",
+     "target": "mc"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "determined"
+    ]
+   ]
+  },
+  {
+   "who": "mc",
+   "at": [
+    -0.589,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "shock"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "mc",
+    "include": [
+     "mc",
+     "ditto_me"
+    ],
+    "framing": "waist_up",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "mc",
+    "include": [
+     "mc",
+     "ditto_me"
+    ],
+    "framing": "chest_up",
+    "side": 8
+   }
+  ]
+ }
+}

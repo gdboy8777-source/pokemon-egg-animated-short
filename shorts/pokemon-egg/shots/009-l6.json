@@ -1,0 +1,114 @@
+{
+ "place": "living_room",
+ "time": "golden",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -1.47,
+    -0.3
+   ],
+   "facing": 14,
+   "moves": [
+    {
+     "at": 0,
+     "move": "cower"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "scared"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "chair",
+   "at": [
+    -0.6,
+    0.9
+   ]
+  },
+  {
+   "thing": "table",
+   "at": [
+    0.7,
+    -0.6
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "puff",
+   "at": [
+    0.6,
+    0.2,
+    0.2
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "gengar",
+   "name": "monster",
+   "at": [
+    0.8,
+    0.6
+   ],
+   "facing": -30,
+   "height": 0.6,
+   "moves": [
+    {
+     "at": 0,
+     "move": "jump"
+    },
+    {
+     "at": 1.2,
+     "move": "roar"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.4,
+     1.8,
+     4.5
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mc"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.336,
+     1.704,
+     3.7
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mc"
+   }
+  ]
+ }
+}

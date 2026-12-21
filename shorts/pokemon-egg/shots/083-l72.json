@@ -1,0 +1,92 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "surprised"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "shop",
+   "at": [
+    0,
+    -3.6
+   ],
+   "text": "OLD MALL"
+  }
+ ],
+ "crowds": [
+  {
+   "count": 26,
+   "area": [
+    -3.4,
+    -2.5,
+    3.4,
+    1.6
+   ],
+   "facing": 0,
+   "move": "talk",
+   "faces": [
+    [
+     0,
+     [
+      "smile",
+      "happy"
+     ]
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     3.5,
+     2.6,
+     10
+    ],
+    "look": [
+     0,
+     1.4,
+     0
+    ],
+    "fov": 42,
+    "focus": "mc"
+   },
+   {
+    "at": "end",
+    "from": [
+     2.94,
+     2.408,
+     8.4
+    ],
+    "look": [
+     0,
+     1.4,
+     0
+    ],
+    "fov": 42,
+    "focus": "mc"
+   }
+  ]
+ }
+}

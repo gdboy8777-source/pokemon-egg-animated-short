@@ -1,0 +1,58 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "vex",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "walk",
+     "to": [
+      0.6,
+      0.6
+     ],
+     "facing": 0
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "angry"
+    ]
+   ]
+  },
+  {
+   "who": "ditto_h",
+   "at": [
+    1.47,
+    -0.3
+   ],
+   "facing": -14,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "scared"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "move": "follow",
+  "on": "vex",
+  "framing": "whole_body",
+  "side": -20,
+  "to_side": 20
+ }
+}

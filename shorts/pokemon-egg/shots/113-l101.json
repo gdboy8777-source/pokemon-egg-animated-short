@@ -1,0 +1,102 @@
+{
+ "place": "living_room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "vex",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "laugh"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "trophy",
+   "at": [
+    1.6,
+    0.6
+   ]
+  },
+  {
+   "thing": "balloon",
+   "at": [
+    -1.7,
+    0.4
+   ]
+  },
+  {
+   "thing": "gift",
+   "at": [
+    1,
+    1
+   ]
+  },
+  {
+   "thing": "tv",
+   "at": [
+    0,
+    1.8,
+    -2.7
+   ],
+   "text": "2,000,000\nFOLLOWERS"
+  }
+ ],
+ "effects": [
+  {
+   "effect": "confetti",
+   "at": [
+    0,
+    3,
+    0.5
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.4,
+     1.8,
+     4.5
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "vex"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.336,
+     1.704,
+     3.7
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "vex"
+   }
+  ]
+ }
+}

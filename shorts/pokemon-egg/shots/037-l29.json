@@ -1,0 +1,42 @@
+{
+ "place": "schoolyard",
+ "time": "noon",
+ "builds": [
+  {
+   "build": "charizard",
+   "name": "charizard",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "height": 1.2,
+   "moves": [
+    {
+     "at": 0,
+     "move": "roar"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "words",
+   "on": "charizard",
+   "text": "LEGS."
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "charizard",
+  "framing": "chest_up",
+  "to": "face",
+  "side": -12
+ }
+}

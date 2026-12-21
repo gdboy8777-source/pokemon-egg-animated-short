@@ -1,0 +1,148 @@
+{
+ "about": "big red vending machine with a glowing window and a panel door",
+ "parts": [
+  {
+   "name": "body",
+   "size": [
+    1,
+    1.9,
+    0.8
+   ],
+   "at": [
+    0,
+    0.95,
+    0
+   ],
+   "colour": "#d8362f",
+   "kind": "body",
+   "look": "metal"
+  },
+  {
+   "name": "window",
+   "size": [
+    0.7,
+    1,
+    0.05
+   ],
+   "at": [
+    -0.06,
+    1.15,
+    0.41
+   ],
+   "colour": "#9fe2f5",
+   "on": "body",
+   "look": "glass"
+  },
+  {
+   "name": "drinks",
+   "size": [
+    0.6,
+    0.8,
+    0.04
+   ],
+   "at": [
+    -0.06,
+    1.15,
+    0.38
+   ],
+   "colour": "#f6c13a",
+   "on": "body",
+   "look": "stripes",
+   "trim": "#4aa3df"
+  },
+  {
+   "name": "panel",
+   "size": [
+    0.7,
+    0.4,
+    0.05
+   ],
+   "at": [
+    -0.06,
+    0.42,
+    0.41
+   ],
+   "colour": "#2b2f3a",
+   "on": "body"
+  },
+  {
+   "name": "buttons",
+   "size": [
+    0.14,
+    0.7,
+    0.05
+   ],
+   "at": [
+    0.37,
+    1.1,
+    0.41
+   ],
+   "colour": "#e8e8e8",
+   "on": "body"
+  },
+  {
+   "name": "top",
+   "size": [
+    0.9,
+    0.2,
+    0.7
+   ],
+   "at": [
+    0,
+    2,
+    0
+   ],
+   "colour": "#fff3d0",
+   "on": "body",
+   "look": "glow"
+  },
+  {
+   "name": "eye",
+   "size": [
+    0.16,
+    0.16,
+    0.03
+   ],
+   "at": [
+    0.2,
+    1.55,
+    0.43
+   ],
+   "colour": "#ffffff",
+   "on": "body",
+   "shape": "ball"
+  },
+  {
+   "name": "eye2",
+   "size": [
+    0.16,
+    0.16,
+    0.03
+   ],
+   "at": [
+    -0.3,
+    1.55,
+    0.43
+   ],
+   "colour": "#ffffff",
+   "on": "body",
+   "shape": "ball"
+  },
+  {
+   "name": "sweat",
+   "size": [
+    0.1,
+    0.18,
+    0.05
+   ],
+   "at": [
+    0.42,
+    1.75,
+    0.43
+   ],
+   "colour": "#79d2ff",
+   "on": "body",
+   "shape": "ball"
+  }
+ ]
+}

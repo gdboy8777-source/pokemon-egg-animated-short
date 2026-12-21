@@ -1,0 +1,82 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "things": [
+  {
+   "thing": "timber_house",
+   "at": [
+    -3,
+    -4
+   ]
+  },
+  {
+   "thing": "timber_house",
+   "at": [
+    3.5,
+    -4
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "charizard",
+   "name": "flyer",
+   "at": [
+    -6,
+    2
+   ],
+   "height": 1.4,
+   "moves": [
+    {
+     "at": 0,
+     "move": "fly",
+     "height": 6,
+     "to": [
+      6,
+      -1
+     ]
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smile"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     6,
+     3.2,
+     8
+    ],
+    "look": [
+     -1,
+     2.4,
+     0
+    ],
+    "fov": 46,
+    "focus": "flyer"
+   },
+   {
+    "at": "end",
+    "from": [
+     -5,
+     4,
+     8
+    ],
+    "look": [
+     1,
+     2.6,
+     0
+    ],
+    "fov": 46,
+    "focus": "flyer"
+   }
+  ]
+ }
+}

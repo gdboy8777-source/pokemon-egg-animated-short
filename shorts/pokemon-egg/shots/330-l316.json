@@ -1,0 +1,98 @@
+{
+ "place": "room",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mom",
+   "at": [
+    -0.589,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "annoyed"
+    ]
+   ]
+  },
+  {
+   "who": "mc",
+   "at": [
+    0.589,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "worried"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "table",
+   "at": [
+    0,
+    0.1
+   ]
+  },
+  {
+   "thing": "box",
+   "at": [
+    0,
+    0.85,
+    0.1
+   ],
+   "text": "CAKE"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0,
+     1.6,
+     3.2
+    ],
+    "look": [
+     0,
+     0.9,
+     0.2
+    ],
+    "fov": 32,
+    "focus": "mom"
+   },
+   {
+    "at": "end",
+    "from": [
+     0,
+     1.5,
+     2.6
+    ],
+    "look": [
+     0,
+     0.9,
+     0.2
+    ],
+    "fov": 32,
+    "focus": "mom"
+   }
+  ]
+ }
+}

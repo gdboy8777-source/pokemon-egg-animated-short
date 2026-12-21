@@ -1,0 +1,92 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "aria",
+   "at": [
+    -0.6649999999999999,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "nod"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "who": "mochi_h",
+   "at": [
+    0.6649999999999999,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "ears_brown",
+   "name": "mochi_h_ears_brown",
+   "on": "mochi_h.head",
+   "at": [
+    0,
+    0.38,
+    0
+   ]
+  },
+  {
+   "build": "tail_fluff",
+   "name": "mochi_h_tail_fluff",
+   "on": "mochi_h.hips",
+   "at": [
+    0,
+    0,
+    -0.25
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "aria",
+    "include": [
+     "aria",
+     "mochi_h"
+    ],
+    "framing": "waist_up",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "aria",
+    "include": [
+     "aria",
+     "mochi_h"
+    ],
+    "framing": "chest_up",
+    "side": 8
+   }
+  ]
+ }
+}

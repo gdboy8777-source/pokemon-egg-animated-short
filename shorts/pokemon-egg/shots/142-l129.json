@@ -1,0 +1,55 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "ditto_h",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "hold_up"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "shock"
+    ]
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "glow",
+   "on": "band",
+   "colour": "#ff2a2a"
+  },
+  {
+   "effect": "shake"
+  }
+ ],
+ "builds": [
+  {
+   "build": "tracker",
+   "name": "band",
+   "on": "ditto_h.hand_left",
+   "at": [
+    0,
+    -0.28,
+    0
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "ditto_h",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

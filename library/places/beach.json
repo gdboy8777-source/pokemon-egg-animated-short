@@ -1,0 +1,22 @@
+{
+ "about": "Wet sand under a cliff. The cliff is behind, the sea is in front. Figures stand between z -6 and z 4. The waterline is at z 4.",
+ "ambience": "sea",
+ "sunset_over": "front",
+ "ground": [{"surface": "sand", "size": [260, 260], "wet": 0.62, "shore": 4.2}],
+ "far": "sea",
+ "backdrop": [{"kind": "cliff", "at": [0, -24]}, {"kind": "islands", "at": [0, 190]}],
+ "things": [
+  {"thing": "boat", "at": [5.4, -9], "turn": 22},
+  {"thing": "boat", "at": [-8.2, -8], "turn": -16, "colour": "#f2efe8", "trim": "#2f63b8"},
+  {"thing": "rock", "at": [-4.4, -4.6], "scale": 1.2},
+  {"thing": "rock", "at": [7.4, -3.2], "scale": 1.7, "turn": 50},
+  {"thing": "parasol", "at": [-11.5, -5], "scale": 1.1},
+  {"thing": "towel", "at": [-10.4, -4.4], "turn": 24}
+ ],
+ "scatter": [
+  {"kind": "gravel", "count": 2600, "area": [-26, -21, 26, -13]},
+  {"kind": "pebbles", "count": 420, "area": [-9, -5, 9, 4]},
+  {"kind": "pebbles", "count": 160, "area": [-3, 0, 3.5, 5]},
+  {"kind": "shells", "count": 60, "area": [-7, -3, 7, 4]}
+ ]
+}

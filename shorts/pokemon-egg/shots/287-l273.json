@@ -1,0 +1,53 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "vex",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "hold_up"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "phone",
+   "at": [
+    0,
+    1.4
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "glow",
+   "at": [
+    0,
+    1.4,
+    0.8
+   ],
+   "colour": "#ff2a2a"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "vex",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}

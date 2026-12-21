@@ -1,0 +1,91 @@
+{
+ "place": "bedroom",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.589,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "point",
+     "target": [
+      0.4,
+      0,
+      0.8
+     ]
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "thinking"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "shell",
+   "at": [
+    0.2,
+    0.9
+   ],
+   "scale": 0.3
+  },
+  {
+   "thing": "shell",
+   "at": [
+    0.5,
+    0.5
+   ],
+   "scale": 0.3
+  },
+  {
+   "thing": "shell",
+   "at": [
+    0.8,
+    0.1
+   ],
+   "scale": 0.3
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     -0.5,
+     1.6,
+     3.6
+    ],
+    "look": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "fov": 40,
+    "focus": "mc"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.8,
+     1.3,
+     3.2
+    ],
+    "look": [
+     1,
+     0.1,
+     0.4
+    ],
+    "fov": 38,
+    "focus": "mc"
+   }
+  ]
+ }
+}

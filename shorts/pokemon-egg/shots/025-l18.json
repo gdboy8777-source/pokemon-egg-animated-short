@@ -1,0 +1,99 @@
+{
+ "place": "room",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "nico",
+   "at": [
+    -0.589,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "shock"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "pikachu",
+   "name": "pikachu",
+   "at": [
+    0.589,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "wave"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "smug"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "fridge",
+   "at": [
+    1.8,
+    -1.9
+   ]
+  },
+  {
+   "thing": "boots",
+   "at": [
+    1,
+    -0.4
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.6,
+     1.8,
+     3.9
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "nico"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.504,
+     1.704,
+     3.1959999999999997
+    ],
+    "look": [
+     0,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "nico"
+   }
+  ]
+ }
+}

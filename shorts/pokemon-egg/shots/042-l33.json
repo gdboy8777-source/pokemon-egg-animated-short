@@ -1,0 +1,44 @@
+{
+ "place": "bedroom",
+ "time": "morning",
+ "builds": [
+  {
+   "build": "egg",
+   "name": "egg",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "jump"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "sounds": [
+  {
+   "at": 0.4,
+   "sound": "knock"
+  },
+  {
+   "at": 1.1,
+   "sound": "knock"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "egg",
+  "framing": "whole_body",
+  "to": "waist_up",
+  "side": -12
+ }
+}

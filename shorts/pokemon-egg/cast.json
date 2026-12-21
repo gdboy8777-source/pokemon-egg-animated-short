@@ -1,0 +1,344 @@
+{
+ "mc": {
+  "skin": "#f1c7a1",
+  "height": 0.82,
+  "hair": {
+   "style": "swept",
+   "colour": "#5a3519"
+  },
+  "top": {
+   "kind": "hoodie",
+   "colour": "#e8574a",
+   "trim": "#fff3cf",
+   "emblem": "star",
+   "second": "#ffd24a"
+  },
+  "legs": {
+   "kind": "jeans",
+   "colour": "#2f4f86"
+  },
+  "shoes": "#f4f2ec"
+ },
+ "nurse": {
+  "skin": "#e6b48d",
+  "hair": {
+   "style": "bun",
+   "colour": "#2b2b33"
+  },
+  "top": {
+   "kind": "blazer",
+   "colour": "#e8f4f2",
+   "trim": "#4fb9a6"
+  },
+  "legs": {
+   "kind": "trousers",
+   "colour": "#4fb9a6"
+  },
+  "shoes": "#f4f2ec",
+  "extras": [
+   {
+    "kind": "glasses",
+    "colour": "#333333"
+   }
+  ]
+ },
+ "nico": {
+  "skin": "#d9a173",
+  "height": 0.85,
+  "hair": {
+   "style": "mop",
+   "colour": "#1d1d24"
+  },
+  "top": {
+   "kind": "tee",
+   "colour": "#3aa56b",
+   "trim": "#e9f7ee"
+  },
+  "legs": {
+   "kind": "shorts",
+   "colour": "#4a4f5c"
+  },
+  "shoes": "#d23b32"
+ },
+ "aria": {
+  "skin": "#f3c9a4",
+  "height": 0.85,
+  "hair": {
+   "style": "pigtails",
+   "colour": "#d96aa0",
+   "band": "#ffffff"
+  },
+  "top": {
+   "kind": "knit",
+   "colour": "#f4a6c8",
+   "trim": "#ffffff",
+   "emblem": "heart",
+   "second": "#ffffff"
+  },
+  "legs": {
+   "kind": "skirt",
+   "colour": "#6b4aa8"
+  },
+  "shoes": "#ffffff"
+ },
+ "axel": {
+  "skin": "#f3c9a4",
+  "height": 0.9,
+  "hair": {
+   "style": "spiky",
+   "colour": "#e8c24a"
+  },
+  "top": {
+   "kind": "blazer",
+   "colour": "#1f2a4d",
+   "trim": "#e6c35a"
+  },
+  "legs": {
+   "kind": "trousers",
+   "colour": "#2a2f44"
+  },
+  "shoes": "#111111",
+  "extras": [
+   {
+    "kind": "chain"
+   }
+  ]
+ },
+ "pika_h": {
+  "skin": "#f5d6b0",
+  "height": 0.9,
+  "hair": {
+   "style": "spiky",
+   "colour": "#f7d21f"
+  },
+  "top": {
+   "kind": "puffer",
+   "colour": "#3aa56b",
+   "trim": "#e9f7ee"
+  },
+  "legs": {
+   "kind": "track",
+   "colour": "#2a2118"
+  },
+  "shoes": "#e8352e"
+ },
+ "mochi_h": {
+  "skin": "#f1c7a1",
+  "height": 0.82,
+  "hair": {
+   "style": "curls",
+   "colour": "#b57a3c"
+  },
+  "top": {
+   "kind": "knit",
+   "colour": "#f3e2bf",
+   "trim": "#b57a3c"
+  },
+  "legs": {
+   "kind": "skirt",
+   "colour": "#8e5a28"
+  },
+  "shoes": "#8e5a28"
+ },
+ "zard_h": {
+  "skin": "#f0b98f",
+  "height": 1.08,
+  "hair": {
+   "style": "spiky",
+   "colour": "#f08a24"
+  },
+  "top": {
+   "kind": "hoodie",
+   "colour": "#f08a24",
+   "trim": "#f6d98f"
+  },
+  "legs": {
+   "kind": "track",
+   "colour": "#2b3140"
+  },
+  "feet": {
+   "kind": "boots",
+   "colour": "#3a2a20"
+  }
+ },
+ "ditto_h": {
+  "skin": "#f4cfe6",
+  "height": 0.88,
+  "hair": {
+   "style": "mop",
+   "colour": "#ff8fc8"
+  },
+  "top": {
+   "kind": "hoodie",
+   "colour": "#7b35a8",
+   "trim": "#f6efe0",
+   "emblem": "wave",
+   "second": "#e9a6e8"
+  },
+  "legs": {
+   "kind": "jeans",
+   "colour": "#3a3f56"
+  },
+  "shoes": "#f4f2ec"
+ },
+ "ditto_me": {
+  "skin": "#f1c7a1",
+  "height": 0.82,
+  "hair": {
+   "style": "swept",
+   "colour": "#5a3519"
+  },
+  "top": {
+   "kind": "hoodie",
+   "colour": "#e8574a",
+   "trim": "#fff3cf",
+   "emblem": "star",
+   "second": "#ffd24a"
+  },
+  "legs": {
+   "kind": "jeans",
+   "colour": "#2f4f86"
+  },
+  "shoes": "#f4f2ec"
+ },
+ "vex": {
+  "skin": "#e9b995",
+  "height": 1.05,
+  "hair": {
+   "style": "swept",
+   "colour": "#2fd6c2"
+  },
+  "top": {
+   "kind": "jersey",
+   "colour": "#16161d",
+   "trim": "#ff4d5e",
+   "emblem": "bolt",
+   "second": "#ffd24a"
+  },
+  "legs": {
+   "kind": "track",
+   "colour": "#16161d"
+  },
+  "hat": {
+   "kind": "headphones",
+   "colour": "#ff4d5e"
+  },
+  "shoes": "#ffffff",
+  "extras": [
+   {
+    "kind": "chain"
+   }
+  ]
+ },
+ "mimo": {
+  "skin": "#f6f1ee",
+  "height": 0.95,
+  "hair": {
+   "style": "bun",
+   "colour": "#ff6f8f"
+  },
+  "top": {
+   "kind": "blazer",
+   "colour": "#2d3e6b",
+   "trim": "#ffffff",
+   "emblem": "shield",
+   "second": "#ffd24a"
+  },
+  "legs": {
+   "kind": "trousers",
+   "colour": "#2d3e6b"
+  },
+  "hat": {
+   "kind": "bow",
+   "colour": "#e8352e"
+  },
+  "shoes": "#ffffff"
+ },
+ "mom": {
+  "skin": "#e9b995",
+  "hair": {
+   "style": "long",
+   "colour": "#3a2418"
+  },
+  "top": {
+   "kind": "plaid",
+   "colour": "#c4584a",
+   "trim": "#f3d9a8"
+  },
+  "legs": {
+   "kind": "jeans",
+   "colour": "#46506a"
+  },
+  "shoes": "#6b4a32",
+  "extras": [
+   {
+    "kind": "apron",
+    "colour": "#f6efe0"
+   }
+  ]
+ },
+ "eli": {
+  "skin": "#f3c9a4",
+  "height": 0.6,
+  "hair": {
+   "style": "mop",
+   "colour": "#7a4a22"
+  },
+  "top": {
+   "kind": "overalls",
+   "colour": "#4a8fd0",
+   "trim": "#fff3cf"
+  },
+  "legs": {
+   "kind": "shorts",
+   "colour": "#3a5f8f"
+  },
+  "hat": {
+   "kind": "beanie",
+   "colour": "#ffd24a"
+  },
+  "shoes": "#d23b32"
+ },
+ "june": {
+  "skin": "#ecc6a0",
+  "height": 0.95,
+  "hair": {
+   "style": "bun",
+   "colour": "#d8d4cc"
+  },
+  "top": {
+   "kind": "knit",
+   "colour": "#7ab57a",
+   "trim": "#f6efe0"
+  },
+  "legs": {
+   "kind": "trousers",
+   "colour": "#5a4a3a"
+  },
+  "shoes": "#6b4a32",
+  "extras": [
+   {
+    "kind": "glasses",
+    "colour": "#b0833a"
+   }
+  ]
+ },
+ "lucas": {
+  "skin": "#f3c9a4",
+  "height": 0.95,
+  "hair": {
+   "style": "afro",
+   "colour": "#ff7b00"
+  },
+  "top": {
+   "kind": "jersey",
+   "colour": "#3a6fd8",
+   "trim": "#ffffff"
+  },
+  "legs": {
+   "kind": "jeans",
+   "colour": "#2b2f3a"
+  },
+  "shoes": "#ffffff"
+ }
+}

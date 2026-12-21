@@ -1,0 +1,84 @@
+{
+ "place": "street",
+ "time": "noon",
+ "figures": [
+  {
+   "who": "aria",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "annoyed"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "eevee",
+   "name": "eevee",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "stern"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "wall_sign",
+   "at": [
+    0,
+    2.2,
+    -2.6
+   ],
+   "text": "NO\nAPPEAL"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "on": "aria",
+    "include": [
+     "aria",
+     "eevee"
+    ],
+    "framing": "waist_up",
+    "side": -10
+   },
+   {
+    "at": "end",
+    "on": "aria",
+    "include": [
+     "aria",
+     "eevee"
+    ],
+    "framing": "chest_up",
+    "side": 8
+   }
+  ]
+ }
+}

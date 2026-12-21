@@ -1,0 +1,88 @@
+{
+ "place": "bedroom",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    -0.589,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "sleepy"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "clock",
+   "at": [
+    0,
+    2.4,
+    -2.5
+   ],
+   "text": "9:00"
+  }
+ ],
+ "builds": [
+  {
+   "build": "egg",
+   "name": "egg",
+   "at": [
+    1,
+    0.2
+   ],
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": []
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     0.4,
+     1.9,
+     3.9
+    ],
+    "look": [
+     -0.4,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mc"
+   },
+   {
+    "at": "end",
+    "from": [
+     0.272,
+     1.7879999999999998,
+     3.1959999999999997
+    ],
+    "look": [
+     -0.4,
+     1.2,
+     -0.5
+    ],
+    "fov": 42,
+    "focus": "mc"
+   }
+  ]
+ }
+}

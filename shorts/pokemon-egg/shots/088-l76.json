@@ -1,0 +1,98 @@
+{
+ "place": "old_town",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    0.95,
+    0.4
+   ],
+   "facing": -24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shift"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "build": "gengar",
+   "name": "gengar",
+   "at": [
+    -0.95,
+    0.4
+   ],
+   "facing": 24,
+   "moves": [
+    {
+     "at": 0,
+     "move": "stand"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "laugh"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "phone",
+   "at": [
+    -1,
+    1.2
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "effect": "sparks",
+   "on": "gengar"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "at": 0,
+    "from": [
+     3.5,
+     2.6,
+     10
+    ],
+    "look": [
+     0,
+     1.4,
+     0
+    ],
+    "fov": 42,
+    "focus": "gengar"
+   },
+   {
+    "at": "end",
+    "from": [
+     2.94,
+     2.408,
+     8.4
+    ],
+    "look": [
+     0,
+     1.4,
+     0
+    ],
+    "fov": 42,
+    "focus": "gengar"
+   }
+  ]
+ }
+}

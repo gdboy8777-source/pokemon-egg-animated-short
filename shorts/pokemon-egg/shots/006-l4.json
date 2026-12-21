@@ -1,0 +1,33 @@
+{
+ "place": "bedroom",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "shrug"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "talk"
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mc",
+  "framing": "chest_up",
+  "to": "face",
+  "side": -12
+ }
+}

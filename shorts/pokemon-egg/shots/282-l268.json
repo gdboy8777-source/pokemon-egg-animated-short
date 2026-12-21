@@ -1,0 +1,52 @@
+{
+ "place": "shop_inside",
+ "time": "night",
+ "figures": [
+  {
+   "who": "mc",
+   "at": [
+    0,
+    0.4
+   ],
+   "facing": 0,
+   "moves": [
+    {
+     "at": 0,
+     "move": "hold_up"
+    }
+   ],
+   "faces": [
+    [
+     0,
+     "determined"
+    ]
+   ]
+  }
+ ],
+ "things": [
+  {
+   "thing": "podium",
+   "at": [
+    0,
+    1
+   ],
+   "text": "NEW FAMILY\nAPPLICATION"
+  },
+  {
+   "thing": "note_card",
+   "at": [
+    0.4,
+    1.2,
+    0.5
+   ],
+   "text": "SIGN"
+  }
+ ],
+ "camera": {
+  "move": "push_in",
+  "on": "mc",
+  "framing": "waist_up",
+  "to": "chest_up",
+  "side": -12
+ }
+}
