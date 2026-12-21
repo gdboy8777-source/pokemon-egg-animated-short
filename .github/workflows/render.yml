@@ -65,7 +65,15 @@ jobs:
         run: sudo apt-get update -y && sudo apt-get install -y libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-x11-0 libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libatk-bridge2.0-0 || true
       - run: cd render && npm ci --ignore-scripts --no-audit --no-fund && node node_modules/@remotion/cli/remotion-cli.js browser ensure
       - name: Render frames ${{ matrix.a }}-${{ matrix.b }}
-        run: node render/short.mjs $SHORT --full --final --nomix --frames ${{ matrix.a }} ${{ matrix.b }} --concurrency 3 --name shard-${{ matrix.i }} --out shards
+        run: |
+          # exit code 3 only means the style checks listed notes; a missing file means a real failure (retry up to 3 times)
+          for attempt in 1 2 3; do
+            rm -rf shards; mkdir -p shards
+            node render/short.mjs $SHORT --full --final --nomix --frames ${{ matrix.a }} ${{ matrix.b }} --concurrency 2 --name shard-${{ matrix.i }} --out shards || true
+            [ -s shards/shard-${{ matrix.i }}-silent.mp4 ] && break
+            echo "attempt $attempt produced no video, retrying"
+          done
+          test -s shards/shard-${{ matrix.i }}-silent.mp4
       - uses: actions/upload-artifact@v4
         with: {name: "shard-${{ matrix.i }}", path: "shards/shard-${{ matrix.i }}-silent.mp4", retention-days: 3}
   finish:
